@@ -1,0 +1,3440 @@
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تقارير الهلال الاحمر بمقاطعة بوليتو</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Cairo', 'Tajawal', 'sans-serif'],
+            mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace']
+          },
+          colors: {
+            crimson: {
+              950: '#2a080c',
+              900: '#4a0d15',
+              800: '#6e121e',
+              700: '#8f1726',
+              600: '#b51d30',
+              500: '#d6243b',
+              400: '#eb495d'
+            },
+            obsidian: {
+              950: '#090b0f',
+              900: '#0f131a',
+              850: '#141923',
+              800: '#1a202c',
+              700: '#252d3d'
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Cairo', 'Tajawal', sans-serif;
+      background-color: #090b0f;
+      color: #f3f4f6;
+      overflow-x: hidden;
+    }
+    ::-webkit-scrollbar {
+      width: 7px;
+      height: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0f131a;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #2b3445;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #8f1726;
+    }
+    .glass-panel {
+      background: linear-gradient(180deg, rgba(20, 25, 35, 0.94) 0%, rgba(15, 19, 26, 0.98) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    }
+    .crimson-glow {
+      box-shadow: 0 0 0 1px rgba(214, 36, 59, 0.35), 0 10px 28px rgba(143, 23, 38, 0.25);
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-obsidian-950 text-gray-100 antialiased selection:bg-crimson-600 selection:text-white">
+  <div id="toastContainer" class="fixed bottom-5 left-5 z-50 flex flex-col gap-2 pointer-events-none max-w-sm w-full px-4 sm:px-0"></div>
+
+  <header class="sticky top-0 z-30 border-b border-white/10 bg-obsidian-950/90 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="px-3 py-2 rounded-xl bg-gradient-to-br from-[#2a070b] via-[#170614] to-[#130724] border border-crimson-500/45 flex items-center gap-2.5 shadow-lg shadow-crimson-950/50 shrink-0">
+          <svg class="w-10 h-10 shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="شعار الهلال الأحمر">
+            <defs>
+              <linearGradient id="emsStarGrad" x1="12" y1="8" x2="52" y2="56" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#b51d30" />
+                <stop offset="100%" stop-color="#5c0c16" />
+              </linearGradient>
+            </defs>
+            <g fill="url(#emsStarGrad)" stroke="#e5e7eb" stroke-width="1.6" stroke-linejoin="round">
+              <rect x="27" y="6" width="10" height="52" rx="1.5" />
+              <rect x="27" y="6" width="10" height="52" rx="1.5" transform="rotate(60 32 32)" />
+              <rect x="27" y="6" width="10" height="52" rx="1.5" transform="rotate(120 32 32)" />
+            </g>
+            <line x1="32" y1="13" x2="32" y2="51" stroke="#f3f4f6" stroke-width="2.4" stroke-linecap="round" />
+            <path d="M29 20 C36 22, 36 27, 29 29 C25 31, 25 36, 33 38 C36 39, 35 44, 30 46" stroke="#ffffff" stroke-width="2" stroke-linecap="round" fill="none" />
+            <path d="M4 43 H19 L23 33 L27 50 L32 28 L36 47 L40 38 L44 43 H60" stroke="#ff3b53" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <div class="leading-none text-left select-none" dir="ltr">
+            <div class="text-[9px] font-extrabold italic tracking-widest text-gray-300">PARAMEDIC</div>
+            <div class="text-base font-black italic tracking-wider text-white drop-shadow">EMS</div>
+            <div class="h-[2px] w-full bg-gradient-to-r from-crimson-500 to-purple-500 mt-0.5"></div>
+          </div>
+          <div class="h-8 w-[1px] bg-white/15 mx-0.5"></div>
+          <div class="w-9 h-9 rounded-lg bg-purple-950/60 border border-purple-500/40 flex items-center justify-center p-1 shadow-inner" title="شعار مقاطعة بوليتو">
+            <svg class="w-full h-full" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="شعار مقاطعة بوليتو">
+              <defs>
+                <linearGradient id="paletoGrad" x1="8" y1="10" x2="58" y2="54" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#4c1d95" />
+                  <stop offset="48%" stop-color="#7e22ce" />
+                  <stop offset="100%" stop-color="#a855f7" />
+                </linearGradient>
+              </defs>
+              <path d="M18 14 L46 6 L60 13 C55 22, 46 27, 33 30 L20 58 C23 44, 26 35, 31 28 C21 29, 13 33, 5 36 C12 28, 15 21, 18 14 Z" fill="url(#paletoGrad)" stroke="#c084fc" stroke-width="0.9" stroke-linejoin="round" />
+              <path d="M18 15 L45 25" stroke="#e9d5ff" stroke-width="0.9" stroke-opacity="0.55" />
+              <path d="M55 22 C46 27, 38 29, 33 35 C29 40, 27 47, 25 53 C31 46, 35 39, 41 35 C47 31, 51 28, 55 22 Z" fill="url(#paletoGrad)" stroke="#c084fc" stroke-width="0.8" stroke-linejoin="round" />
+            </svg>
+          </div>
+        </div>
+        <div>
+          <h1 class="text-lg sm:text-xl font-extrabold tracking-tight text-white">
+            تقارير الهلال الاحمر بمقاطعة بوليتو
+          </h1>
+          <div class="mt-1.5 flex items-center gap-1.5 flex-wrap">
+            <span class="text-[11px] font-bold text-gray-400">نطاق التقرير:</span>
+            <div class="inline-flex p-0.5 rounded-xl bg-obsidian-900 border border-white/15">
+              <button
+                id="regionBtnLos"
+                type="button"
+                class="px-3 py-1 rounded-lg text-xs font-extrabold transition cursor-pointer bg-crimson-600 text-white shadow"
+              >
+                لوس سانتوس
+              </button>
+              <button
+                id="regionBtnSandy"
+                type="button"
+                class="px-3 py-1 rounded-lg text-xs font-extrabold transition cursor-pointer text-gray-300 hover:text-white"
+              >
+                ساندي وبوليتو
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 flex-wrap">
+        <button
+          id="toggleModeBtn"
+          type="button"
+          class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-obsidian-800 hover:bg-obsidian-700 text-gray-100 border border-white/10 transition flex items-center gap-2 cursor-pointer"
+          title="التبديل بين عرض أوامر النقل فقط أو عرض الملخص الكامل"
+        >
+          <span id="modeIcon" class="w-2 h-2 rounded-full bg-emerald-400"></span>
+          <span id="modeLabel">طريقة العرض: ترتيب وحدات الميدان + الملخص</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 pb-3">
+      <div class="inline-flex p-1 rounded-2xl bg-obsidian-900 border border-white/10 gap-1 w-full sm:w-auto">
+        <button
+          id="tabBtnDispatch"
+          type="button"
+          class="flex-1 sm:flex-initial px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-2 bg-crimson-600 text-white shadow cursor-pointer"
+        >
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+          </svg>
+          <span>1. ترتيب وحدات الميدان</span>
+        </button>
+        <button
+          id="tabBtnReport"
+          type="button"
+          class="flex-1 sm:flex-initial px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-2 text-gray-300 hover:text-white hover:bg-obsidian-800 cursor-pointer"
+        >
+          <svg class="w-4 h-4 text-crimson-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+          </svg>
+          <span>2. تحديث تقرير العمليات</span>
+        </button>
+        <button
+          id="tabBtnSupervisors"
+          type="button"
+          class="flex-1 sm:flex-initial px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold transition flex items-center justify-center gap-2 text-gray-300 hover:text-white hover:bg-obsidian-800 cursor-pointer"
+        >
+          <svg class="w-4 h-4 text-purple-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+          </svg>
+          <span>3. للمشرفين فقط</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 py-6 space-y-6">
+    <!-- التبويب الأول -->
+    <div id="dispatchTabView" class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      <div class="lg:col-span-5 space-y-5">
+        <section class="glass-panel rounded-2xl p-4 sm:p-5 space-y-4">
+          <div class="flex items-center justify-between gap-2 flex-wrap">
+            <div>
+              <h2 class="text-base font-extrabold text-white flex items-center gap-2">
+                <span class="w-2 h-5 rounded-full bg-crimson-600"></span>
+                قراءة صورة قائمة الراديو
+              </h2>
+              <p class="text-[11px] text-gray-400 mt-0.5">
+                ارفع من الألبوم، اسحب الصورة، أو الصق لقطة الشاشة مباشرة.
+              </p>
+            </div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <label
+                for="imageFileInput"
+                class="px-3 py-1 rounded-lg text-xs font-extrabold bg-crimson-600 hover:bg-crimson-500 active:scale-95 text-white shadow transition cursor-pointer select-none inline-flex items-center gap-1.5"
+              >
+                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12" />
+                </svg>
+                <span>اختر من الألبوم</span>
+              </label>
+              <button
+                id="pasteClipboardBtn"
+                type="button"
+                class="px-3 py-1 rounded-lg text-xs font-extrabold bg-obsidian-800 hover:bg-obsidian-700 active:scale-95 text-emerald-300 border border-emerald-500/35 shadow transition cursor-pointer select-none inline-flex items-center gap-1.5"
+              >
+                <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
+                </svg>
+                <span>لصق صورة (Ctrl+V)</span>
+              </button>
+            </div>
+          </div>
+
+          <div
+            id="dropZone"
+            tabindex="0"
+            class="relative group rounded-xl border-2 border-dashed border-white/15 hover:border-crimson-500/70 bg-obsidian-900/70 hover:bg-obsidian-900 transition p-5 text-center focus:outline-none focus:border-crimson-500"
+          >
+            <div
+              id="dragOverlayBadge"
+              class="hidden pointer-events-none absolute inset-0 z-20 rounded-xl bg-crimson-950/90 border-2 border-crimson-400 flex flex-col items-center justify-center gap-2 p-4 backdrop-blur-sm"
+            >
+              <svg class="w-9 h-9 text-crimson-400 animate-bounce" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" />
+              </svg>
+              <span class="text-sm font-extrabold text-white">أفلت الصورة هنا فوراً لبدء القراءة</span>
+            </div>
+
+            <input
+              id="imageFileInput"
+              type="file"
+              accept="image/*,image/png,image/jpeg,image/webp"
+              class="sr-only"
+              aria-label="اختيار صورة من الألبوم أو الملفات"
+            />
+            <label for="imageFileInput" id="dropPlaceholder" class="block space-y-3 py-2 cursor-pointer select-none">
+              <div class="w-12 h-12 mx-auto rounded-2xl bg-crimson-950 border border-crimson-700/50 flex items-center justify-center text-crimson-400 group-hover:scale-105 transition">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <div class="text-sm font-bold text-gray-200">
+                اضغط هنا لاختيار صورة من الألبوم أو اسحبها إلى هنا
+              </div>
+              <div class="pt-1">
+                <span class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-extrabold bg-crimson-600 hover:bg-crimson-500 text-white shadow-md">
+                  <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                  <span>فتح ألبوم الصور / الملفات</span>
+                </span>
+              </div>
+              <p class="text-xs text-gray-400 leading-relaxed">
+                أو الصق لقطة شاشة مباشرة بالضغط على <kbd class="px-1.5 py-0.5 text-[11px] bg-obsidian-800 rounded border border-white/15 text-gray-200 font-mono">Ctrl+V</kbd>
+              </p>
+            </label>
+
+            <div id="previewWrapper" class="hidden space-y-3">
+              <div class="grid grid-cols-1 gap-2.5">
+                <div class="space-y-1">
+                  <div class="text-[11px] font-bold text-gray-400 text-center">الصورة الأصلية</div>
+                  <img id="imagePreview" src="" alt="معاينة صورة الراديو الأصلية" class="max-h-52 w-full object-contain rounded-xl border border-white/10 bg-black/60" />
+                </div>
+                <div class="hidden space-y-1">
+                  <img id="processedPreview" src="" alt="معاينة الصورة المعالجة" class="max-h-52 w-full object-contain rounded-xl border border-emerald-500/30 bg-white" />
+                </div>
+              </div>
+
+              <div class="hidden rounded-xl bg-obsidian-950/90 border border-white/10 p-3 space-y-2.5 text-right">
+                <select id="ocrEngineSelect" class="bg-obsidian-900">
+                  <option value="hybrid">تلقائي ذكي</option>
+                </select>
+                <span id="ocrThresholdVal">165</span>
+                <input id="ocrThresholdSlider" type="range" min="90" max="230" value="165" />
+                <input id="autoCropHudCheckbox" type="checkbox" checked />
+                <span id="autoFixBadge"></span>
+              </div>
+
+              <div class="flex items-center justify-between gap-2 text-xs">
+                <span id="imageMeta" class="text-gray-400 truncate">تم تحميل الصورة</span>
+                <div class="flex items-center gap-2 shrink-0 flex-wrap justify-end">
+                  <label
+                    for="imageFileInput"
+                    class="px-2.5 py-1 rounded-lg bg-obsidian-800 hover:bg-obsidian-700 text-emerald-300 border border-emerald-500/30 font-bold transition cursor-pointer select-none"
+                  >
+                    تغيير الصورة
+                  </label>
+                  <button
+                    id="clearImageBtn"
+                    type="button"
+                    class="px-2.5 py-1 rounded-lg bg-obsidian-800 hover:bg-obsidian-700 text-gray-300 border border-white/10 transition cursor-pointer"
+                  >
+                    إزالة
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="ocrStatusBox" class="hidden rounded-xl bg-obsidian-900 border border-crimson-500/30 p-3.5 space-y-2.5">
+            <div class="flex items-center justify-between text-xs">
+              <span class="flex items-center gap-2 font-bold text-crimson-300">
+                <span class="w-4 h-4 rounded-full border-2 border-crimson-400 border-t-transparent animate-spin inline-block"></span>
+                <span id="ocrStatusText">جاري الانتظار وقراءة الصورة...</span>
+              </span>
+              <span id="ocrProgressPercent" class="font-mono text-gray-300">0%</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-obsidian-950 overflow-hidden">
+              <div id="ocrProgressBar" class="h-full bg-gradient-to-l from-crimson-500 to-crimson-700 transition-all duration-200" style="width: 0%"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="glass-panel rounded-2xl p-4 sm:p-5 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <h2 class="text-sm font-extrabold text-white flex items-center gap-2">
+              <span class="w-2 h-4 rounded-full bg-gray-400"></span>
+              قائمة الموجة (تعديل يدوي أو تلقائي من الصورة)
+            </h2>
+            <button
+              id="clearLinesBtn"
+              type="button"
+              class="text-xs text-gray-400 hover:text-crimson-400 transition cursor-pointer"
+            >
+              مسح القائمة
+            </button>
+          </div>
+
+          <textarea
+            id="rawLinesTextarea"
+            rows="9"
+            dir="rtl"
+            placeholder="تظهر هنا السطور المستخرجة من الصورة تلقائياً، أو يمكنك لصق القائمة نصياً هنا..."
+            class="w-full rounded-xl bg-obsidian-950 border border-white/15 focus:border-crimson-500 focus:outline-none p-3 text-xs sm:text-sm leading-relaxed text-gray-100 placeholder:text-gray-600 resize-y"
+          ></textarea>
+
+          <div class="pt-1 border-t border-white/10 space-y-2">
+            <span class="block text-[11px] font-bold text-gray-400">إضافة سريعة لوحدة:</span>
+            <div class="grid grid-cols-12 gap-2">
+              <select id="quickRoleSelect" class="col-span-4 bg-obsidian-900 border border-white/15 rounded-lg px-2 py-2 text-xs font-bold text-gray-200 focus:outline-none focus:border-crimson-500">
+                <option value="ميداني">وحدة ميدانية</option>
+                <option value="بحث وإنقاذ">بحث وإنقاذ</option>
+                <option value="دعم">دعم</option>
+                <option value="الميناء">الميناء</option>
+                <option value="العمليات">العمليات</option>
+                <option value="نائب العمليات">نائب العمليات</option>
+                <option value="مشرف ميداني">مشرف ميداني</option>
+                <option value="إشراف عام">إشراف عام</option>
+                <option value="قيادة">قيادة</option>
+                <option value="كود 7">كود 7</option>
+              </select>
+              <select id="quickSectorSelect" class="col-span-4 bg-obsidian-900 border border-white/15 rounded-lg px-2 py-2 text-xs font-bold text-gray-200 focus:outline-none focus:border-crimson-500">
+                <option value="لام 2">لام 2</option>
+                <option value="لام 4">لام 4</option>
+                <option value="لام 3">لام 3</option>
+                <option value="لام 1">لام 1</option>
+                <option value="فرسان">فرسان</option>
+                <option value="لام 5">لام 5</option>
+              </select>
+              <input
+                id="quickCodeInput"
+                type="text"
+                placeholder="E-208"
+                dir="ltr"
+                class="col-span-4 bg-obsidian-900 border border-white/15 rounded-lg px-2.5 py-2 text-xs font-mono font-bold text-white uppercase focus:outline-none focus:border-crimson-500"
+              />
+            </div>
+            <button
+              id="addQuickUnitBtn"
+              type="button"
+              class="w-full py-2 rounded-xl text-xs font-extrabold bg-obsidian-800 hover:bg-obsidian-700 text-gray-100 border border-white/10 transition cursor-pointer"
+            >
+              + إضافة للقائمة
+            </button>
+          </div>
+        </section>
+      </div>
+
+      <div class="lg:col-span-7 space-y-5">
+        <section class="glass-panel crimson-glow rounded-2xl p-5 sm:p-6 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-2.5">
+              <div class="w-3 h-3 rounded-full bg-crimson-500 animate-pulse"></div>
+              <h2 class="text-base sm:text-lg font-extrabold text-white">
+                ترتيب وحدات الميدان
+              </h2>
+              <span id="countedUnitsBadge" class="px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-crimson-900/90 text-crimson-300 border border-crimson-500/40">
+                الوحدات المحسوبة: 0
+              </span>
+            </div>
+
+            <button
+              id="copyCommandsBtn"
+              type="button"
+              class="px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-crimson-600 hover:bg-crimson-500 active:scale-[0.99] text-white shadow-lg shadow-crimson-950/60 transition flex items-center gap-2 cursor-pointer"
+            >
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+              </svg>
+              <span>نسخ ترتيب وحدات الميدان</span>
+            </button>
+          </div>
+
+          <div id="commandsContainer" class="space-y-2.5"></div>
+          <div id="statusNotesBar" class="pt-2 border-t border-white/10 flex flex-wrap gap-2 text-xs"></div>
+        </section>
+
+        <div id="summarySection" class="space-y-5">
+          <section class="glass-panel rounded-2xl p-5 space-y-4">
+            <div class="flex items-center justify-between">
+              <h3 class="text-sm font-extrabold text-white">
+                حالة التوزيع الحالية مقابل المستهدف حسب الأولوية
+              </h3>
+              <span id="regionPrioritySummary" class="text-[11px] text-gray-400">
+                لوس سانتوس (لام 2 ← لام 4 ← لام 3 ← لام 1)
+              </span>
+            </div>
+            <div id="sectorsGrid" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-3"></div>
+          </section>
+
+          <section class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="glass-panel rounded-2xl p-4 space-y-2.5">
+              <div class="flex items-center justify-between">
+                <h4 class="text-xs font-extrabold text-emerald-400">الوحدات المحسوبة في التوزيع</h4>
+                <span id="includedCountLabel" class="text-xs font-mono text-gray-400">0</span>
+              </div>
+              <div id="includedChips" class="flex flex-wrap gap-1.5 min-h-[32px]"></div>
+            </div>
+
+            <div class="glass-panel rounded-2xl p-4 space-y-2.5">
+              <div class="flex items-center justify-between">
+                <h4 class="text-xs font-extrabold text-amber-400">العناصر المستبعدة من التوزيع</h4>
+                <span id="excludedCountLabel" class="text-xs font-mono text-gray-400">0</span>
+              </div>
+              <div id="excludedChips" class="flex flex-wrap gap-1.5 min-h-[32px]"></div>
+            </div>
+          </section>
+
+          <section class="glass-panel rounded-2xl p-4 space-y-3">
+            <h4 class="text-xs font-extrabold text-white">تصنيف الوحدات في القائمة</h4>
+            <div id="parsedBreakdownList" class="divide-y divide-white/5 rounded-xl bg-obsidian-950/90 border border-white/10 overflow-hidden"></div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <!-- التبويب الثاني -->
+    <div id="reportTabView" class="hidden space-y-6">
+      <section class="glass-panel rounded-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-4 border border-crimson-600/25">
+        <div class="space-y-1">
+          <h2 class="text-base sm:text-lg font-extrabold text-white flex items-center gap-2">
+            <span class="w-2.5 h-5 rounded-full bg-crimson-600"></span>
+            تحديث تقرير العمليات
+          </h2>
+          <p class="text-xs text-gray-400">
+            يُحدّث التقرير بناءً على التقرير السابق والصورة الجديدة مع منع تكرار نفس الموقع لأي وحدة وإدراج الغائبين في <span class="text-rose-400 font-bold">تسجيل خروج</span>
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2.5">
+          <div class="flex items-center gap-2 bg-obsidian-900 border border-white/10 rounded-xl px-3 py-2 text-xs">
+            <span class="text-gray-400 font-bold">رقم التقرير الجديد:</span>
+            <input
+              id="reportNumberInput"
+              type="number"
+              min="1"
+              value="2"
+              class="w-16 bg-obsidian-950 border border-white/15 rounded-lg px-2 py-1 text-center font-mono font-extrabold text-white focus:outline-none focus:border-crimson-500"
+            />
+            <label class="inline-flex items-center gap-1.5 text-[11px] text-gray-300 cursor-pointer select-none">
+              <input id="autoIncrementReportCheckbox" type="checkbox" checked class="accent-crimson-600 rounded" />
+              <span>تلقائي (+1)</span>
+            </label>
+          </div>
+
+          <div class="flex items-center gap-2 bg-obsidian-900 border border-emerald-500/30 rounded-xl px-3 py-2 text-xs">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            <span class="text-gray-400">الوقت الفعلي:</span>
+            <span id="liveClockBadge" class="font-mono font-extrabold text-emerald-300">--:--</span>
+          </div>
+
+          <button
+            id="refreshReportNowBtn"
+            type="button"
+            class="px-3.5 py-2 rounded-xl text-xs font-extrabold bg-crimson-600 hover:bg-crimson-500 text-white shadow transition cursor-pointer"
+          >
+            تحديث الوقت والتوليد الآن
+          </button>
+        </div>
+      </section>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+        <section class="lg:col-span-6 glass-panel rounded-2xl p-4 sm:p-5 flex flex-col justify-between space-y-3">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between gap-2 flex-wrap">
+              <h3 class="text-sm font-extrabold text-white flex items-center gap-2">
+                <span class="w-2 h-4 rounded-full bg-amber-500"></span>
+                التقرير السابق
+              </h3>
+              <button
+                id="copyBlankDraftBtn"
+                type="button"
+                class="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-obsidian-800 hover:bg-obsidian-700 text-sky-300 border border-sky-500/30 transition cursor-pointer"
+              >
+                نسخ نموذج تقرير فارغ
+              </button>
+            </div>
+            <p class="text-[11px] text-gray-400">
+              يتم نسخ التقرير السابق <kbd class="px-1 py-0.5 bg-obsidian-800 rounded text-[10px] font-mono">Ctrl+C</kbd> ولصقه <kbd class="px-1 py-0.5 bg-obsidian-800 rounded text-[10px] font-mono">Ctrl+V</kbd>
+            </p>
+          </div>
+
+          <textarea
+            id="previousReportTextarea"
+            rows="14"
+            dir="rtl"
+            placeholder="الصق هنا التقرير السابق بالكامل..."
+            class="w-full flex-1 rounded-xl bg-obsidian-950 border border-white/15 focus:border-amber-500 focus:outline-none p-3 text-xs leading-relaxed text-gray-100 placeholder:text-gray-600 resize-y"
+          ></textarea>
+        </section>
+
+        <section id="reportDropZone" class="lg:col-span-6 glass-panel rounded-2xl p-4 sm:p-5 flex flex-col justify-between space-y-3 border border-white/10 transition">
+          <div class="space-y-2">
+            <div class="flex items-center justify-between gap-2 flex-wrap">
+              <h3 class="text-sm font-extrabold text-white flex items-center gap-2">
+                <span class="w-2 h-4 rounded-full bg-emerald-500"></span>
+                صورة الموجة
+              </h3>
+              <div class="flex items-center gap-1.5">
+                <label
+                  for="imageFileInput"
+                  id="reportUploadImageBtn"
+                  class="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-emerald-950/70 hover:bg-emerald-900/80 text-emerald-300 border border-emerald-500/30 transition cursor-pointer select-none inline-flex items-center gap-1"
+                >
+                  <span>رفع من الألبوم</span>
+                </label>
+                <button
+                  id="reportPasteClipboardBtn"
+                  type="button"
+                  class="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-obsidian-800 hover:bg-obsidian-700 text-gray-200 border border-white/15 transition cursor-pointer select-none"
+                >
+                  لصق صورة
+                </button>
+              </div>
+            </div>
+            <p class="text-[11px] text-gray-400">
+              تصوير الموجة <kbd class="px-1 py-0.5 bg-obsidian-800 rounded text-[10px] font-mono">Ctrl+Shift+C</kbd> ولصقها <kbd class="px-1 py-0.5 bg-obsidian-800 rounded text-[10px] font-mono">Ctrl+V</kbd> ليتم توزيع الوحدات تلقائياً
+            </p>
+          </div>
+
+          <textarea
+            id="reportWaveLinesTextarea"
+            rows="11"
+            dir="rtl"
+            placeholder="ارفع صورة للموجة أو الصق سطورها هنا..."
+            class="w-full flex-1 rounded-xl bg-obsidian-950 border border-white/15 focus:border-emerald-500 focus:outline-none p-3 text-xs leading-relaxed text-gray-100 placeholder:text-gray-600 resize-y"
+          ></textarea>
+
+          <div class="pt-2 border-t border-white/10 space-y-2">
+            <span class="block text-[11px] font-bold text-gray-400">إضافة سريعة لوحدة جديدة:</span>
+            <div class="grid grid-cols-12 gap-2">
+              <select id="reportQuickRoleSelect" class="col-span-4 bg-obsidian-900 border border-white/15 rounded-lg px-2 py-2 text-xs font-bold text-gray-200 focus:outline-none focus:border-emerald-500">
+                <option value="ميداني">وحدة ميدانية</option>
+                <option value="بحث وإنقاذ">بحث وإنقاذ</option>
+                <option value="قيادة">قيادة</option>
+                <option value="الميناء">الميناء</option>
+                <option value="دعم">دعم</option>
+                <option value="العمليات">العمليات</option>
+                <option value="نائب العمليات">نائب العمليات</option>
+                <option value="مشرف ميداني">مشرف ميداني</option>
+                <option value="إشراف عام">إشراف عام</option>
+                <option value="كود 7">كود 7</option>
+              </select>
+              <select id="reportQuickSectorSelect" class="col-span-4 bg-obsidian-900 border border-white/15 rounded-lg px-2 py-2 text-xs font-bold text-gray-200 focus:outline-none focus:border-emerald-500">
+                <option value="لام 2">لام 2</option>
+                <option value="لام 4">لام 4</option>
+                <option value="لام 3">لام 3</option>
+                <option value="لام 1">لام 1</option>
+                <option value="فرسان">فرسان</option>
+                <option value="لام 5">لام 5</option>
+              </select>
+              <input
+                id="reportQuickCodeInput"
+                type="text"
+                placeholder="E-208"
+                dir="ltr"
+                class="col-span-4 bg-obsidian-900 border border-white/15 rounded-lg px-2.5 py-2 text-xs font-mono font-bold text-white uppercase focus:outline-none focus:border-emerald-500"
+              />
+            </div>
+            <button
+              id="reportAddQuickUnitBtn"
+              type="button"
+              class="w-full py-2 rounded-xl text-xs font-extrabold bg-emerald-950/80 hover:bg-emerald-900/90 text-emerald-200 border border-emerald-500/35 transition cursor-pointer"
+            >
+              + إضافة الوحدة إلى القائمة وتحديث التقرير
+            </button>
+          </div>
+
+          <div class="pt-2 border-t border-white/10 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-[11px] font-bold text-rose-300">تسجيل خروج سريع لوحدة:</span>
+              <span class="text-[10px] text-gray-400">تُدرج في تسجيل خروج ويُعوَّض نقصها تلقائياً</span>
+            </div>
+            <div class="grid grid-cols-12 gap-2">
+              <input
+                id="reportQuickLogoutInput"
+                type="text"
+                placeholder="أدخل كود الوحدة (مثال: E-208)"
+                dir="ltr"
+                class="col-span-8 bg-obsidian-900 border border-rose-500/30 rounded-lg px-2.5 py-2 text-xs font-mono font-bold text-white uppercase focus:outline-none focus:border-rose-500"
+              />
+              <button
+                id="reportQuickLogoutBtn"
+                type="button"
+                class="col-span-4 py-2 rounded-lg text-xs font-extrabold bg-rose-950/85 hover:bg-rose-900 text-rose-200 border border-rose-500/40 transition cursor-pointer"
+              >
+                تسجيل خروج
+              </button>
+            </div>
+          </div>
+
+          <div id="reportOcrStatusBox" class="hidden rounded-xl bg-obsidian-900 border border-emerald-500/35 p-3 space-y-2">
+            <div class="flex items-center justify-between text-xs">
+              <span class="flex items-center gap-2 font-bold text-emerald-300">
+                <span class="w-3.5 h-3.5 rounded-full border-2 border-emerald-400 border-t-transparent animate-spin inline-block"></span>
+                <span id="reportOcrStatusText">جاري العمل على قراءة الصورة وتحديث التقرير...</span>
+              </span>
+              <span id="reportOcrProgressPercent" class="font-mono font-extrabold text-emerald-200">0%</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-obsidian-950 overflow-hidden">
+              <div id="reportOcrProgressBar" class="h-full bg-gradient-to-l from-emerald-400 to-emerald-600 transition-all duration-200" style="width: 0%"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <section class="glass-panel rounded-2xl p-4 sm:p-6 space-y-4 border border-emerald-500/25">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div class="space-y-0.5">
+            <h3 class="text-base font-extrabold text-white flex items-center gap-2">
+              <span class="w-2.5 h-5 rounded-full bg-emerald-500"></span>
+              التقرير المحدّث الجاهز للنسخ
+            </h3>
+            <p class="text-xs text-gray-400">
+              يظهر هنا التقرير المحدّث تلقائياً، ويمكنك نسخه أو تعديله يدوياً قبل الإرسال.
+            </p>
+          </div>
+          <button
+            id="copyGeneratedReportBtn"
+            type="button"
+            class="px-4 py-2 rounded-xl text-xs sm:text-sm font-extrabold bg-emerald-600 hover:bg-emerald-500 text-white shadow transition flex items-center gap-2 cursor-pointer"
+          >
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+            </svg>
+            <span>نسخ التقرير المحدّث</span>
+          </button>
+        </div>
+
+        <textarea
+          id="generatedReportOutput"
+          rows="16"
+          dir="rtl"
+          class="w-full rounded-xl bg-obsidian-950 border border-white/15 focus:border-emerald-500 focus:outline-none p-3.5 text-xs sm:text-sm leading-relaxed text-gray-100 resize-y"
+        ></textarea>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 pt-2">
+          <div class="lg:col-span-7 rounded-xl bg-obsidian-950/90 border border-white/10 p-4 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h4 class="text-xs sm:text-sm font-extrabold text-white">مقارنة مواقع الوحدات عن التقرير السابق</h4>
+              <span id="rotationStatusBadge" class="px-2.5 py-1 rounded-lg text-xs font-extrabold bg-obsidian-800 text-gray-300 border border-white/15">
+                بانتظار البيانات
+              </span>
+            </div>
+            <div id="rotationComparisonList" class="divide-y divide-white/5 rounded-xl bg-obsidian-900/70 border border-white/10 overflow-hidden"></div>
+          </div>
+
+          <div class="lg:col-span-5 rounded-xl bg-obsidian-950/90 border border-white/10 p-4 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h4 class="text-xs sm:text-sm font-extrabold text-rose-400">الوحدات المنتقلة إلى تسجيل خروج</h4>
+              <span id="loggedOutCountBadge" class="px-2.5 py-0.5 rounded-full text-xs font-mono font-extrabold bg-rose-950 text-rose-300 border border-rose-500/30">
+                0
+              </span>
+            </div>
+            <div id="loggedOutChips" class="flex flex-wrap gap-1.5 min-h-[36px]"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- التبويب الثالث -->
+    <div id="supervisorsTabView" class="hidden space-y-6">
+      <section id="supervisorAuthGate" class="glass-panel rounded-2xl p-6 sm:p-8 max-w-md mx-auto border border-purple-500/30 space-y-4 text-center">
+        <div class="w-12 h-12 mx-auto rounded-2xl bg-purple-950/70 border border-purple-500/40 flex items-center justify-center text-purple-300">
+          <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+          </svg>
+        </div>
+        <div class="space-y-1">
+          <h2 class="text-lg font-extrabold text-white">3. للمشرفين فقط</h2>
+          <p class="text-xs text-gray-400">أدخل كلمة المرور للوصول إلى مقارنة التقارير ومراقبة المشرفين.</p>
+        </div>
+        <form id="supervisorAuthForm" class="space-y-3 text-right">
+          <div>
+            <label for="supervisorPasswordInput" class="block text-xs font-bold text-gray-300 mb-1.5">كلمة المرور</label>
+            <input
+              id="supervisorPasswordInput"
+              type="password"
+              dir="ltr"
+              autocomplete="current-password"
+              placeholder="••••••••"
+              class="w-full rounded-xl bg-obsidian-950 border border-white/15 focus:border-purple-500 focus:outline-none px-3.5 py-2.5 text-sm font-mono text-white placeholder:text-gray-600"
+            />
+          </div>
+          <p id="supervisorAuthError" class="hidden text-xs font-bold text-rose-400">كلمة المرور غير صحيحة، حاول مرة أخرى.</p>
+          <button
+            type="submit"
+            class="w-full py-2.5 rounded-xl text-xs sm:text-sm font-extrabold bg-purple-600 hover:bg-purple-500 text-white shadow transition cursor-pointer"
+          >
+            دخول المشرفين
+          </button>
+        </form>
+      </section>
+
+      <section id="supervisorsOnlySection" class="hidden glass-panel rounded-2xl p-4 sm:p-6 space-y-5 border border-purple-500/30">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-3.5">
+          <div class="space-y-1">
+            <h3 class="text-base sm:text-lg font-extrabold text-white flex items-center gap-2">
+              <span class="w-2.5 h-5 rounded-full bg-purple-500"></span>
+              <span>مراجعة التقرير</span>
+            </h3>
+            <p class="text-xs text-gray-400">
+              مقارنة <span class="text-amber-300 font-bold">تقرير 1</span> مع <span class="text-emerald-300 font-bold">تقرير 2</span> للتحقق من تبدّل مواقع الوحدات، وصحة ترتيب وتوزيع الوحدات حسب العدد، ورصد المشرفين الميدانيين والإشراف العام الذين تم تسجيل خروجهم أو حذف أكوادهم.
+            </p>
+          </div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <button
+              id="syncSupFromMainBtn"
+              type="button"
+              class="px-3 py-1.5 rounded-xl text-xs font-bold bg-obsidian-800 hover:bg-obsidian-700 text-purple-200 border border-purple-500/30 transition cursor-pointer"
+            >
+              مزامنة من الخانات أعلاه
+            </button>
+            <button
+              id="clearSupCompareBtn"
+              type="button"
+              class="px-3 py-1.5 rounded-xl text-xs font-bold bg-obsidian-800 hover:bg-obsidian-700 text-gray-300 border border-white/10 transition cursor-pointer"
+            >
+              مسح التقارير
+            </button>
+            <button
+              id="lockSupervisorsBtn"
+              type="button"
+              class="px-3 py-1.5 rounded-xl text-xs font-bold bg-rose-950/60 hover:bg-rose-900/70 text-rose-200 border border-rose-500/30 transition cursor-pointer"
+            >
+              قفل الخانة
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+          <div class="lg:col-span-6 space-y-2">
+            <label for="supReport1Textarea" class="flex items-center justify-between text-xs font-extrabold text-amber-300">
+              <span>تقرير 1</span>
+              <span class="text-[11px] text-gray-400 font-normal">التقرير السابق / الأول</span>
+            </label>
+            <textarea
+              id="supReport1Textarea"
+              rows="11"
+              dir="rtl"
+              placeholder="ضع هنا نص تقرير 1..."
+              class="w-full rounded-xl bg-obsidian-950 border border-white/15 focus:border-amber-400 focus:outline-none p-3 text-xs leading-relaxed text-gray-100 placeholder:text-gray-600 resize-y"
+            ></textarea>
+          </div>
+
+          <div class="lg:col-span-6 space-y-2">
+            <label for="supReport2Textarea" class="flex items-center justify-between text-xs font-extrabold text-emerald-300">
+              <span>تقرير 2</span>
+              <span class="text-[11px] text-gray-400 font-normal">التقرير الجديد / الثاني</span>
+            </label>
+            <textarea
+              id="supReport2Textarea"
+              rows="11"
+              dir="rtl"
+              placeholder="ضع هنا نص تقرير 2..."
+              class="w-full rounded-xl bg-obsidian-950 border border-white/15 focus:border-emerald-400 focus:outline-none p-3 text-xs leading-relaxed text-gray-100 placeholder:text-gray-600 resize-y"
+            ></textarea>
+          </div>
+        </div>
+
+        <div class="rounded-xl bg-obsidian-950/90 border border-white/10 p-4 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h4 class="text-xs sm:text-sm font-extrabold text-white">
+              التحقق من صحة ترتيب وتوزيع الوحدات في تقرير 2 حسب العدد المتواجد
+            </h4>
+            <span id="distributionAuditBadge" class="px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-obsidian-800 text-gray-300 border border-white/15">
+              بانتظار الإدخال
+            </span>
+          </div>
+          <div id="distributionAuditDetails" class="text-xs text-gray-400">
+            أدخل تقرير 2 للتحقق من مطابقة عدد الوحدات وتوزيعها على القطاعات حسب الأولوية والحدود المعتمدة.
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 pt-1">
+          <div class="lg:col-span-6 rounded-xl bg-obsidian-950/90 border border-white/10 p-4 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h4 class="text-xs sm:text-sm font-extrabold text-amber-300">
+                الوحدات التي لم يتبدّل موقعها في تقرير 2
+              </h4>
+              <span id="unchangedUnitsCountBadge" class="px-2.5 py-0.5 rounded-full text-xs font-mono font-extrabold bg-amber-950/80 text-amber-300 border border-amber-500/30">
+                0
+              </span>
+            </div>
+            <div id="unchangedUnitsList" class="divide-y divide-white/5 rounded-xl bg-obsidian-900/70 border border-white/10 overflow-hidden">
+              <div class="p-3.5 text-xs text-gray-500 text-center">أدخل تقرير 1 وتقرير 2 لعرض حالة تبدّل مواقع الوحدات.</div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 rounded-xl bg-obsidian-950/90 border border-white/10 p-4 space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <h4 class="text-xs sm:text-sm font-extrabold text-rose-400">
+                مشرف ميداني / إشراف عام تم تسجيل خروجه أو حذف منشنه/كوده
+              </h4>
+              <div class="flex items-center gap-2">
+                <button
+                  id="copyAllMissingSupervisorsBtn"
+                  type="button"
+                  class="hidden px-2.5 py-0.5 rounded-lg text-[11px] font-bold bg-purple-950/80 hover:bg-purple-900 text-purple-200 border border-purple-500/35 transition cursor-pointer"
+                >
+                  نسخ
+                </button>
+                <span id="missingSupervisorsCountBadge" class="px-2.5 py-0.5 rounded-full text-xs font-mono font-extrabold bg-rose-950/80 text-rose-300 border border-rose-500/30">
+                  0
+                </span>
+              </div>
+            </div>
+            <p class="text-[11px] text-gray-400">
+              بالنسبة للمشرف الميداني يتم التركيز على <span class="text-purple-300 font-bold">منشن الديسكورد</span> الذي كان متواجداً في <span class="text-amber-300 font-bold">تقرير 1</span> ولم يعد موجوداً في <span class="text-emerald-300 font-bold">تقرير 2</span> (أو انتقل إلى تسجيل خروج).
+            </p>
+            <div id="missingSupervisorsList" class="space-y-2 min-h-[48px]">
+              <div class="p-3.5 rounded-xl bg-obsidian-900/70 border border-white/10 text-xs text-gray-500 text-center">
+                لا توجد منشنات مشرفين مفقودة أو مسجّلة خروج حالياً.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const REGION_PROFILES = {
+        los: {
+          id: 'los',
+          label: 'لوس سانتوس',
+          reportCityName: 'لوس سانتوس',
+          allSectors: ['لام 2', 'لام 4', 'لام 3', 'لام 1', 'فرسان', 'لام 5'],
+          reportOrder: ['لام 1', 'لام 2', 'لام 3', 'لام 4', 'لام 5', 'فرسان'],
+          priorityOrder: ['لام 2', 'لام 4', 'لام 3', 'لام 1'],
+          caps: {
+            'لام 2': 3,
+            'لام 4': 3,
+            'لام 3': 2,
+            'لام 1': 3,
+            'فرسان': 1,
+            'لام 5': 1
+          },
+          specialSector: 'فرسان',
+          specialMinUnits: 5,
+          overflowSectors: ['لام 5', 'فرسان']
+        },
+        sandy: {
+          id: 'sandy',
+          label: 'ساندي و بوليتو',
+          reportCityName: 'ساندي و بوليتو',
+          allSectors: ['سين 1', 'باء 1', 'سين', 'جيم 1', 'باء', 'جيم 2'],
+          reportOrder: ['سين 1', 'سين', 'باء 1', 'باء', 'جيم 1', 'جيم 2'],
+          priorityOrder: ['سين 1', 'باء 1', 'سين', 'جيم 1', 'باء'],
+          caps: {
+            'سين 1': 4,
+            'باء 1': 3,
+            'سين': 4,
+            'جيم 1': 3,
+            'باء': 4,
+            'جيم 2': 3
+          },
+          specialSector: null,
+          specialMinUnits: 999,
+          overflowSectors: ['جيم 2']
+        }
+      };
+
+      let currentRegionKey = 'los';
+      let commandsOnlyMode = false;
+      let latestCommandsText = '';
+      let activeTab = 'dispatch';
+      const SUPERVISOR_PASSCODE = 'EMS1EMS2027';
+      let isSupervisorUnlocked = false;
+      let dragCounter = 0;
+
+      function getActiveRegion() {
+        return REGION_PROFILES[currentRegionKey] || REGION_PROFILES.los;
+      }
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function escapeAttr(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;');
+      }
+
+      const regionBtnLos = document.getElementById('regionBtnLos');
+      const regionBtnSandy = document.getElementById('regionBtnSandy');
+      const regionPrioritySummary = document.getElementById('regionPrioritySummary');
+      const quickSectorSelect = document.getElementById('quickSectorSelect');
+      const reportQuickSectorSelect = document.getElementById('reportQuickSectorSelect');
+      const rawLinesTextarea = document.getElementById('rawLinesTextarea');
+      const commandsContainer = document.getElementById('commandsContainer');
+      const statusNotesBar = document.getElementById('statusNotesBar');
+      const countedUnitsBadge = document.getElementById('countedUnitsBadge');
+      const sectorsGrid = document.getElementById('sectorsGrid');
+      const includedChips = document.getElementById('includedChips');
+      const excludedChips = document.getElementById('excludedChips');
+      const includedCountLabel = document.getElementById('includedCountLabel');
+      const excludedCountLabel = document.getElementById('excludedCountLabel');
+      const parsedBreakdownList = document.getElementById('parsedBreakdownList');
+      const summarySection = document.getElementById('summarySection');
+      const toggleModeBtn = document.getElementById('toggleModeBtn');
+      const modeLabel = document.getElementById('modeLabel');
+
+      // =========================================================================
+      // ضع مفتاح Gemini API المجاني هنا بين علامتي التنصيص قبل رفع الملف على الاستضافة
+      // مثال: const GEMINI_API_KEY = 'AIzaSyXXXXXXXXXXXXXXXXXXXXXXXXXXXX';
+      // =========================================================================
+      const GEMINI_API_KEY = 'AQ.Ab8RN6Kb2-uAfAqSdliB1Hi6eOvASSU7T2TJ7MmpZ1ZU33c99g';
+
+      const tabBtnDispatch = document.getElementById('tabBtnDispatch');
+      const tabBtnReport = document.getElementById('tabBtnReport');
+      const tabBtnSupervisors = document.getElementById('tabBtnSupervisors');
+      const dispatchTabView = document.getElementById('dispatchTabView');
+      const reportTabView = document.getElementById('reportTabView');
+      const supervisorsTabView = document.getElementById('supervisorsTabView');
+      const supervisorAuthGate = document.getElementById('supervisorAuthGate');
+      const supervisorAuthForm = document.getElementById('supervisorAuthForm');
+      const supervisorPasswordInput = document.getElementById('supervisorPasswordInput');
+      const supervisorAuthError = document.getElementById('supervisorAuthError');
+      const supervisorsOnlySection = document.getElementById('supervisorsOnlySection');
+      const previousReportTextarea = document.getElementById('previousReportTextarea');
+      const reportWaveLinesTextarea = document.getElementById('reportWaveLinesTextarea');
+      const generatedReportOutput = document.getElementById('generatedReportOutput');
+      const rotationComparisonList = document.getElementById('rotationComparisonList');
+      const rotationStatusBadge = document.getElementById('rotationStatusBadge');
+      const loggedOutChips = document.getElementById('loggedOutChips');
+      const loggedOutCountBadge = document.getElementById('loggedOutCountBadge');
+      const reportNumberInput = document.getElementById('reportNumberInput');
+      const autoIncrementReportCheckbox = document.getElementById('autoIncrementReportCheckbox');
+      const liveClockBadge = document.getElementById('liveClockBadge');
+      const manualLoggedOutCodes = new Set();
+      const supReport1Textarea = document.getElementById('supReport1Textarea');
+      const supReport2Textarea = document.getElementById('supReport2Textarea');
+      const distributionAuditBadge = document.getElementById('distributionAuditBadge');
+      const distributionAuditDetails = document.getElementById('distributionAuditDetails');
+      const unchangedUnitsCountBadge = document.getElementById('unchangedUnitsCountBadge');
+      const unchangedUnitsList = document.getElementById('unchangedUnitsList');
+      const missingSupervisorsCountBadge = document.getElementById('missingSupervisorsCountBadge');
+      const missingSupervisorsList = document.getElementById('missingSupervisorsList');
+
+      const dropZone = document.getElementById('dropZone');
+      const dragOverlayBadge = document.getElementById('dragOverlayBadge');
+      const reportDropZone = document.getElementById('reportDropZone');
+      const imageFileInput = document.getElementById('imageFileInput');
+      const dropPlaceholder = document.getElementById('dropPlaceholder');
+      const previewWrapper = document.getElementById('previewWrapper');
+      const imagePreview = document.getElementById('imagePreview');
+      const processedPreview = document.getElementById('processedPreview');
+      const imageMeta = document.getElementById('imageMeta');
+      const ocrStatusBox = document.getElementById('ocrStatusBox');
+      const ocrStatusText = document.getElementById('ocrStatusText');
+      const ocrProgressPercent = document.getElementById('ocrProgressPercent');
+      const ocrProgressBar = document.getElementById('ocrProgressBar');
+      const ocrThresholdSlider = document.getElementById('ocrThresholdSlider');
+      const ocrThresholdVal = document.getElementById('ocrThresholdVal');
+      const reportOcrStatusBox = document.getElementById('reportOcrStatusBox');
+      const reportOcrStatusText = document.getElementById('reportOcrStatusText');
+      const reportOcrProgressPercent = document.getElementById('reportOcrProgressPercent');
+      const reportOcrProgressBar = document.getElementById('reportOcrProgressBar');
+      let currentOcrScope = 'dispatch';
+
+      function showToast(message, type = 'info') {
+        const container = document.getElementById('toastContainer');
+        if (!container) return;
+        const colors = {
+          success: 'bg-emerald-950/95 border-emerald-500/50 text-emerald-200',
+          warning: 'bg-amber-950/95 border-amber-500/50 text-amber-200',
+          error: 'bg-rose-950/95 border-rose-500/50 text-rose-200',
+          info: 'bg-obsidian-900/95 border-white/20 text-gray-100'
+        };
+        const toast = document.createElement('div');
+        toast.className = `pointer-events-auto rounded-xl border px-4 py-3 text-xs font-bold shadow-xl backdrop-blur-md transition-all duration-300 ${colors[type] || colors.info}`;
+        toast.textContent = message;
+        container.appendChild(toast);
+        setTimeout(() => {
+          toast.style.opacity = '0';
+          toast.style.transform = 'translateY(8px)';
+          setTimeout(() => toast.remove(), 300);
+        }, 3200);
+      }
+
+      async function copyToClipboard(text, successMsg = 'تم النسخ إلى الحافظة') {
+        const cleanText = String(text ?? '');
+        if (!cleanText.trim()) {
+          showToast('لا يوجد نص لنسخه حالياً', 'warning');
+          return;
+        }
+        try {
+          if (navigator.clipboard && window.isSecureContext && typeof navigator.clipboard.writeText === 'function') {
+            await navigator.clipboard.writeText(cleanText);
+            showToast(successMsg, 'success');
+            return;
+          }
+        } catch {
+          // fallback below
+        }
+
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = cleanText;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.top = '0';
+          ta.style.left = '0';
+          ta.style.opacity = '0.01';
+          document.body.appendChild(ta);
+          ta.focus();
+          ta.select();
+          ta.setSelectionRange(0, ta.value.length);
+          const ok = document.execCommand('copy');
+          document.body.removeChild(ta);
+          if (ok) {
+            showToast(successMsg, 'success');
+          } else {
+            showToast('تعذر النسخ تلقائياً، يرجى النسخ يدوياً', 'error');
+          }
+        } catch {
+          showToast('تعذر النسخ تلقائياً، يرجى النسخ يدوياً', 'error');
+        }
+      }
+
+      function syncSupervisorGateView() {
+        if (!supervisorAuthGate || !supervisorsOnlySection) return;
+        if (isSupervisorUnlocked) {
+          supervisorAuthGate.classList.add('hidden');
+          supervisorsOnlySection.classList.remove('hidden');
+          renderSupervisorsComparison();
+        } else {
+          supervisorsOnlySection.classList.add('hidden');
+          supervisorAuthGate.classList.remove('hidden');
+        }
+      }
+
+      function switchTab(tabName) {
+        activeTab = tabName;
+        const activeClasses = ['bg-crimson-600', 'text-white', 'shadow'];
+        const inactiveClasses = ['text-gray-300', 'hover:text-white', 'hover:bg-obsidian-800'];
+
+        [tabBtnDispatch, tabBtnReport, tabBtnSupervisors].forEach((btn) => {
+          if (!btn) return;
+          btn.classList.remove(...activeClasses, ...inactiveClasses);
+        });
+
+        dispatchTabView?.classList.add('hidden');
+        reportTabView?.classList.add('hidden');
+        supervisorsTabView?.classList.add('hidden');
+
+        if (tabName === 'report') {
+          tabBtnReport?.classList.add(...activeClasses);
+          tabBtnDispatch?.classList.add(...inactiveClasses);
+          tabBtnSupervisors?.classList.add(...inactiveClasses);
+          reportTabView?.classList.remove('hidden');
+          renderReportUpdater();
+        } else if (tabName === 'supervisors') {
+          tabBtnSupervisors?.classList.add(...activeClasses);
+          tabBtnDispatch?.classList.add(...inactiveClasses);
+          tabBtnReport?.classList.add(...inactiveClasses);
+          supervisorsTabView?.classList.remove('hidden');
+          syncSupervisorGateView();
+        } else {
+          tabBtnDispatch?.classList.add(...activeClasses);
+          tabBtnReport?.classList.add(...inactiveClasses);
+          tabBtnSupervisors?.classList.add(...inactiveClasses);
+          dispatchTabView?.classList.remove('hidden');
+          renderAll();
+        }
+      }
+
+      function cleanExtractedOcrText(rawText) {
+        return String(rawText || '')
+          .replace(/\[\s*\d+\s*\]/g, '')
+          .replace(/\[[^\]]*\]/g, '')
+          .replace(/\[[^\n\r]*$/gm, '')
+          .replace(/^[^\n\r\[]*\]/gm, '')
+          .replace(/[|lI!]/g, (ch) => (ch === '|' ? '|' : ch))
+          .replace(/[ \t]+/g, ' ')
+          .replace(/\r?\n[ \t]+/g, '\n')
+          .trim();
+      }
+
+      function normalizeExtractedWaveLines(rawText) {
+        const lines = String(rawText || '')
+          .replace(/[٠-٩]/g, (d) => '٠١٢٣٤٥٦٧٨٩'.indexOf(d))
+          .split(/\r?\n/);
+
+        const cleanedLines = [];
+        const seenCodes = new Set();
+        const seenLines = new Set();
+
+        for (const rawLine of lines) {
+          let line = String(rawLine || '')
+            .replace(/\[[^\]]*\]/g, '')
+            .replace(/\[[^\n\r]*$/g, '')
+            .replace(/^[^\n\r\[]*\]/g, '')
+            .replace(/[*©®™£€¥•◆◇►◄«»]/g, ' ')
+            .replace(/\b(?:of|io|id)\b/gi, ' ')
+            .replace(/\s*\|\s*/g, ' | ')
+            .replace(/\s+/g, ' ')
+            .trim();
+
+          if (!line || /موجة\s*الهلال|تقارير\s*الهلال|Radio\s*\[/i.test(line)) {
+            continue;
+          }
+
+          line = line
+            .replace(/لام\s*1(?=\d)/g, 'لام 1')
+            .replace(/لام\s*2(?=\d)/g, 'لام 2')
+            .replace(/لام\s*3(?=\d)/g, 'لام 3')
+            .replace(/لام\s*4(?=\d)/g, 'لام 4')
+            .replace(/لام\s*5(?=\d)/g, 'لام 5')
+            .replace(/(?:ل[اأإ]م|لام|ام|لا\s*م)\s*[lI|!]/gi, 'لام 1')
+            .replace(/(?:ل[اأإ]م|لام|ام)\s*[zZ]/gi, 'لام 2')
+            .replace(/(?:سين|سير|سن)\s*[lI|!]/gi, 'سين 1')
+            .replace(/(?:باء|با|ياء)\s*[lI|!]/gi, 'باء 1')
+            .replace(/(?:جيم|جم)\s*[lI|!]/gi, 'جيم 1')
+            .replace(/(?:جيم|جم)\s*[zZ]/gi, 'جيم 2')
+            .replace(/فرسا[نن]/g, 'فرسان')
+            .replace(/اشراف\s*عام/g, 'إشراف عام')
+            .replace(/مشرف\s*ميدان[يى]/g, 'مشرف ميداني')
+            .replace(/بحث\s*و\s*[اإأ]نقاذ/g, 'بحث وإنقاذ')
+            .replace(/المينا(?:ء)?/g, 'الميناء')
+            .replace(/\bCC\s*\|\s*H\s*[-–—]?\s*0?53\b/i, 'CC|H-053')
+            .replace(/\bCCI\s*H\s*[-–—]?\s*0?5\b/i, 'CC|H-053')
+            .replace(/\bCC\s*\|\s*E\s*[-–—]?\s*208\d*\b/i, 'CC|E-208')
+            .replace(/\b([EHPRSAMG])\s*[-–—~=_]?\s*([0-9OIlSsB]{3})\d*\b/gi, (_, l, rawDigits) => {
+              const fixedDigits = rawDigits
+                .replace(/[Oo]/g, '0')
+                .replace(/[Il|!]/g, '1')
+                .replace(/[Ss]/g, '5')
+                .replace(/[B]/g, '8');
+              return `${l.toUpperCase()}-${fixedDigits}`;
+            });
+
+          const { displayCode, baseCode } = extractUnitCode(line);
+          const sector = detectSectorInText(line);
+          const isOps = /(^|\|\s*)العمليات(\s*\||$)/.test(line) && !/نائب\s*العمليات/.test(line);
+          const isDeputyOps = /نائب\s*العمليات/.test(line);
+          const isSupervisor = /مشرف\s*ميداني/.test(line);
+          const isGeneralSup = /(?:^|\|\s*)(?:إشراف|اشراف)\s*عام(\s*\||$)/.test(line) || (baseCode === 'E-035' && !isSupervisor && !isDeputyOps && !isOps);
+          const isKnight = /فرسان/.test(line);
+          const isSearchAndRescue = /بحث\s*و\s*[اإأ]نقاذ|البحث\s*و\s*ال[اإأ]نقاذ/.test(line);
+          const isPortUnit = /(?:^|\|\s*)(?:الميناء|المينا)(?:\s*\||$)/.test(line);
+          const isSupportUnit = /(?:^|\|\s*)دعم(?:\s*\||$)/.test(line);
+          const isLeadership = /(?:^|\|\s*)قيادة(?:\s*\||$)/.test(line);
+          const mentionMatch = line.match(/(<@!?\d+>)/);
+
+          let rolePrefix = '';
+          if (isDeputyOps) {
+            rolePrefix = sector ? `نائب العمليات | ${sector}` : 'نائب العمليات';
+          } else if (isOps) {
+            rolePrefix = sector ? `العمليات | ${sector}` : 'العمليات';
+          } else if (isSupervisor) {
+            rolePrefix = 'مشرف ميداني';
+          } else if (isGeneralSup) {
+            rolePrefix = 'إشراف عام';
+          } else if (isLeadership) {
+            rolePrefix = 'قيادة';
+          } else if (isSearchAndRescue) {
+            rolePrefix = 'بحث وإنقاذ';
+          } else if (isPortUnit) {
+            rolePrefix = 'الميناء';
+          } else if (isSupportUnit) {
+            rolePrefix = 'دعم';
+          } else if (isKnight) {
+            rolePrefix = 'فرسان';
+          } else if (sector) {
+            rolePrefix = sector;
+          }
+
+          const resolvedIdentifier = mentionMatch && isSupervisor ? mentionMatch[1] : displayCode;
+          let finalLine = '';
+          if (rolePrefix && resolvedIdentifier) {
+            finalLine = `${rolePrefix} | ${resolvedIdentifier}`;
+          } else if (resolvedIdentifier) {
+            finalLine = resolvedIdentifier;
+          } else if (rolePrefix) {
+            finalLine = rolePrefix;
+          } else {
+            continue;
+          }
+
+          finalLine = finalLine
+            .replace(/\s*\|\s*/g, ' | ')
+            .replace(/^[\s|:-]+|[\s|:-]+$/g, '')
+            .trim();
+
+          if (!finalLine) continue;
+
+          const dedupKey = finalLine.toLowerCase();
+          const codeKey = (mentionMatch && isSupervisor ? mentionMatch[1] : baseCode || displayCode || '').toUpperCase();
+          if (codeKey && seenCodes.has(codeKey)) continue;
+          if (seenLines.has(dedupKey)) continue;
+
+          if (codeKey) seenCodes.add(codeKey);
+          seenLines.add(dedupKey);
+          cleanedLines.push(finalLine);
+        }
+
+        return cleanedLines.join('\n');
+      }
+
+      function splitCompositeRadioLine(line) {
+        const clean = String(line || '').trim();
+        if (!clean) return [];
+        const parts = clean
+          .split(/\s*(?:;|،|•|◆|◇)\s*/)
+          .map((p) => p.trim())
+          .filter(Boolean);
+        return parts.length > 0 ? parts : [clean];
+      }
+
+      function normalizeRadioLineForOrder(line) {
+        let s = String(line || '')
+          .replace(/\[\s*\d+\s*\]/g, '')
+          .replace(/[٠-٩]/g, (d) => '٠١٢٣٤٥٦٧٨٩'.indexOf(d))
+          .replace(/\s*\|\s*/g, ' | ')
+          .replace(/\s+/g, ' ')
+          .trim();
+
+        s = s
+          .replace(/لام\s*1(?=\d)/g, 'لام 1')
+          .replace(/لام\s*2(?=\d)/g, 'لام 2')
+          .replace(/لام\s*3(?=\d)/g, 'لام 3')
+          .replace(/لام\s*4(?=\d)/g, 'لام 4')
+          .replace(/لام\s*5(?=\d)/g, 'لام 5')
+          .replace(/اشراف\s*عام/g, 'إشراف عام')
+          .replace(/([A-Za-z])\s*[-–—~=_]\s*(\d{3})\d+/g, (_, l, d) => `${l.toUpperCase()}-${d}`)
+          .replace(/([A-Za-z])\s*[-–—~=_]\s*(\d{2,4})/g, (_, l, d) => `${l.toUpperCase()}-${d}`);
+
+        s = s
+          .replace(/^[\s|:-]+|[\s|:-]+$/g, '')
+          .replace(/\s*\|\s*\|\s*/g, ' | ')
+          .trim();
+
+        if (!s || /^[\W_]+$/.test(s)) return '';
+        return s;
+      }
+
+      function extractUnitCode(rawLine) {
+        const normalized = String(rawLine || '')
+          .replace(/[٠-٩]/g, (d) => '٠١٢٣٤٥٦٧٨٩'.indexOf(d))
+          .replace(/([A-Za-z])\s*[-–—~=_]\s*(\d(?:\s*\d){1,3})/g, (_, letter, digits) => `${letter.toUpperCase()}-${digits.replace(/\s+/g, '')}`);
+
+        const ccPrefixMatch = normalized.match(/\b(CC|CD|CB|CA)\s*\|\s*([EHPRSAMG]-\d{2,3})(?=\d|\s|\||\[|$)/i);
+        if (ccPrefixMatch) {
+          const prefix = ccPrefixMatch[1].toUpperCase();
+          const codePart = ccPrefixMatch[2].toUpperCase();
+          return { displayCode: `${prefix}|${codePart}`, baseCode: codePart };
+        }
+
+        const ccPrefixFourMatch = normalized.match(/\b(CC|CD|CB|CA)\s*\|\s*([EHPRSAMG]-\d{4})\b/i);
+        if (ccPrefixFourMatch) {
+          const prefix = ccPrefixFourMatch[1].toUpperCase();
+          const codePart = ccPrefixFourMatch[2].toUpperCase();
+          return { displayCode: `${prefix}|${codePart}`, baseCode: codePart };
+        }
+
+        const ccSuffixMatch = normalized.match(/\b([EHPRSAMG]-\d{2,4})\s*\|\s*(CC|CD|CB|CA)\b/i);
+        if (ccSuffixMatch) {
+          const codePart = ccSuffixMatch[1].toUpperCase();
+          const prefix = ccSuffixMatch[2].toUpperCase();
+          return { displayCode: `${prefix}|${codePart}`, baseCode: codePart };
+        }
+
+        const singleThreeMatch = normalized.match(/\b([EHPRSAMG]-\d{3})(?=\d|\s|\||\[|$)/i);
+        if (singleThreeMatch) {
+          return { displayCode: singleThreeMatch[1].toUpperCase(), baseCode: singleThreeMatch[1].toUpperCase() };
+        }
+
+        const singleMatch = normalized.match(/\b([EHPRSAMG]-\d{2,4})\b/i);
+        if (singleMatch) {
+          return { displayCode: singleMatch[1].toUpperCase(), baseCode: singleMatch[1].toUpperCase() };
+        }
+
+        const compactMatch = normalized.match(/\b([EHPRSAMG])(\d{3,4})\b/i);
+        if (compactMatch) {
+          const codePart = `${compactMatch[1].toUpperCase()}-${compactMatch[2].slice(0, 3)}`;
+          return { displayCode: codePart, baseCode: codePart };
+        }
+
+        const bareUnitNumMatch = normalized.match(/(?:^|\s|\|)(\d{3,4})(?=\s|\||$)/);
+        if (bareUnitNumMatch && !/^(4005|3860|1446|4162|3915|3755|3521|2886|3716|3329|3866|1187|1310|1349|1171|1373)$/.test(bareUnitNumMatch[1])) {
+          const codePart = `E-${bareUnitNumMatch[1].slice(0, 3)}`;
+          return { displayCode: codePart, baseCode: codePart };
+        }
+
+        return { displayCode: '', baseCode: '' };
+      }
+
+      function detectSectorInText(text) {
+        const clean = String(text || '')
+          .replace(/[٠-٩]/g, (d) => '٠١٢٣٤٥٦٧٨٩'.indexOf(d))
+          .replace(/\s+/g, ' ');
+        const baaMatch = clean.match(/(?:^|\|\s*|\s)باء\s*(1)?(?=\s*\||$|\s)/);
+        if (baaMatch) return baaMatch[1] ? 'باء 1' : 'باء';
+        const seenMatch = clean.match(/(?:^|\|\s*|\s)سين\s*(1)?(?=\s*\||$|\s)/);
+        if (seenMatch) return seenMatch[1] ? 'سين 1' : 'سين';
+        const jeemMatch = clean.match(/(?:^|\|\s*|\s)جيم\s*([12])(?=\s*\||$|\s)/);
+        if (jeemMatch) return `جيم ${jeemMatch[1]}`;
+        if (/فرسان/.test(clean)) return 'فرسان';
+        const lamMatch = clean.match(/لام\s*([1-5])/);
+        if (lamMatch) return `لام ${lamMatch[1]}`;
+        return null;
+      }
+
+      function extractCustomWaveTitle(rawLine, baseCode) {
+        const parts = String(rawLine || '')
+          .replace(/\[\s*\d+\s*\]/g, '')
+          .split('|')
+          .map((p) => p.trim())
+          .filter(Boolean);
+
+        const titleParts = parts.filter((p) => {
+          if (baseCode && p.toUpperCase().includes(baseCode.toUpperCase())) return false;
+          if (/^(CC|CD)$/i.test(p)) return false;
+          return true;
+        });
+
+        return titleParts.join(' | ').trim();
+      }
+
+      function parseRadioLines(rawText) {
+        const lines = (rawText || '')
+          .split(/\r?\n/)
+          .map((l) => l.trim())
+          .filter(Boolean);
+
+        const entries = [];
+        for (const line of lines) {
+          if (/موجة\s*الهلال|تقارير\s*الهلال|Radio\s*\[/i.test(line)) continue;
+
+          const { displayCode, baseCode } = extractUnitCode(line);
+          const sector = detectSectorInText(line);
+          const isOps = /(^|\|\s*)العمليات(\s*\||$)/.test(line) && !/نائب\s*العمليات/.test(line);
+          const isDeputyOps = /نائب\s*العمليات/.test(line);
+          const isCode7 = /كود\s*7|code\s*7/i.test(line);
+          const isExplicitSupervisor = /مشرف\s*ميداني/.test(line);
+          const isExplicitGeneralSup = /إشراف\s*عام|اشراف\s*عام/.test(line);
+          const isExplicitLeadership = /قيادة\s*الهلال|مساعد\s*القائد|نائب\s*القائد|(?:^|\|\s*)قيادة(?:\s*\||$)/.test(line);
+          const isSearchAndRescue = /بحث\s*و\s*[اإأ]نقاذ|البحث\s*و\s*ال[اإأ]نقاذ/.test(line);
+          const isPortUnit = /(?:^|\|\s*)(?:الميناء|المينا)(?:\s*\||$)/.test(line);
+          const isSupportUnit = /(?:^|\|\s*)دعم(?:\s*\||$)/.test(line);
+          const isSpecialSquad = /رعد\s*\d+/.test(line);
+          const mentionMatch = line.match(/(<@!?\d+>)/);
+
+          if (!displayCode && !sector && !(isExplicitSupervisor && mentionMatch)) continue;
+
+          const codePrefixMatch = baseCode.match(/^([EHPRSAMG])-(\d+)$/i);
+          const codeLetter = codePrefixMatch ? codePrefixMatch[1].toUpperCase() : '';
+          const numericE = codeLetter === 'E' && codePrefixMatch ? parseInt(codePrefixMatch[2], 10) : null;
+
+          let roleLabel = 'وحدة ميدانية';
+          let included = false;
+          let excludeReason = '';
+
+          if (isCode7) {
+            roleLabel = 'كود 7';
+            excludeReason = 'كود 7';
+          } else if (isSearchAndRescue) {
+            roleLabel = 'بحث وإنقاذ';
+            excludeReason = 'بحث وإنقاذ';
+          } else if (isPortUnit) {
+            roleLabel = 'الميناء';
+            excludeReason = 'الميناء';
+          } else if (isSupportUnit) {
+            roleLabel = 'دعم';
+            excludeReason = 'دعم';
+          } else if (isExplicitLeadership || (numericE !== null && numericE < 11)) {
+            roleLabel = 'قيادة';
+            excludeReason = 'قيادة';
+          } else if (isExplicitGeneralSup || (numericE !== null && numericE < 50)) {
+            roleLabel = 'إشراف عام';
+            excludeReason = 'إشراف عام';
+          } else if (isExplicitSupervisor || (numericE !== null && numericE < 200)) {
+            roleLabel = 'مشرف ميداني';
+            excludeReason = 'مشرف ميداني';
+          } else if (['H', 'R', 'P'].includes(codeLetter) && !sector) {
+            roleLabel = 'عسكري';
+            excludeReason = 'عسكري';
+          } else if (['S', 'A', 'M'].includes(codeLetter) && !sector) {
+            roleLabel = 'إداري';
+            excludeReason = 'إداري';
+          } else if (codeLetter === 'G' && !sector) {
+            roleLabel = 'ميكانيك';
+            excludeReason = 'ميكانيك';
+          } else if (isOps || isDeputyOps) {
+            roleLabel = isOps ? 'العمليات' : 'نائب العمليات';
+            if (sector) {
+              included = true;
+            } else {
+              excludeReason = roleLabel;
+            }
+          } else if (sector) {
+            roleLabel = 'وحدة ميدانية';
+            included = true;
+          } else if (codeLetter === 'E') {
+            const customTitle = extractCustomWaveTitle(line, baseCode);
+            roleLabel = customTitle || 'مسمى خاص';
+            excludeReason = roleLabel;
+          } else if (isSpecialSquad) {
+            roleLabel = 'فرقة خاصة';
+            excludeReason = 'فرقة خاصة';
+          } else {
+            excludeReason = 'غير موجّه';
+          }
+
+          entries.push({
+            raw: line,
+            code: mentionMatch && isExplicitSupervisor ? mentionMatch[1] : (displayCode || line.slice(0, 14)),
+            baseCode: mentionMatch && isExplicitSupervisor ? mentionMatch[1] : (baseCode || displayCode || line.slice(0, 14)),
+            sector,
+            roleLabel,
+            isCode7,
+            isOps,
+            isDeputyOps,
+            included,
+            excludeReason
+          });
+        }
+        return entries;
+      }
+
+      function computeDispatchPlan(entries) {
+        const region = getActiveRegion();
+        const regionSectors = region.allSectors;
+        const included = entries.filter((e) => e.included);
+        const excluded = entries.filter((e) => !e.included);
+        const total = included.length;
+
+        const currentBySector = {};
+        regionSectors.forEach((s) => {
+          currentBySector[s] = included.filter((u) => u.sector === s);
+        });
+
+        const targetCounts = {};
+        regionSectors.forEach((s) => {
+          targetCounts[s] = 0;
+        });
+
+        let remaining = total;
+        const specialSec = region.specialSector;
+        const specialCap = specialSec ? region.caps[specialSec] ?? 1 : 0;
+        const specialActive = Boolean(specialSec) && total >= (region.specialMinUnits || 5) && specialCap > 0;
+
+        if (specialActive && remaining > 0) {
+          targetCounts[specialSec] = 1;
+          remaining -= 1;
+        }
+
+        const activePriority = region.priorityOrder.filter((s) => (region.caps[s] ?? 0) > 0);
+        let guard = 0;
+        while (remaining > 0 && guard < 120) {
+          guard++;
+          let allocatedInRound = false;
+          for (const sector of activePriority) {
+            if (remaining <= 0) break;
+            const cap = region.caps[sector] ?? 2;
+            if (targetCounts[sector] < cap) {
+              targetCounts[sector]++;
+              remaining--;
+              allocatedInRound = true;
+            }
+          }
+          if (!allocatedInRound) break;
+        }
+
+        if (remaining > 0 && Array.isArray(region.overflowSectors)) {
+          for (const ovSec of region.overflowSectors) {
+            if (remaining <= 0) break;
+            if (targetCounts[ovSec] === undefined) continue;
+            const maxExtra = region.caps[ovSec] ?? (ovSec === 'لام 5' ? 1 : 2);
+            const addCount = Math.min(maxExtra, remaining);
+            targetCounts[ovSec] += addCount;
+            remaining -= addCount;
+          }
+        }
+
+        const workingPools = {};
+        regionSectors.forEach((s) => {
+          workingPools[s] = [...currentBySector[s]].sort((a, b) => {
+            const aLead = a.isOps || a.isDeputyOps ? 1 : 0;
+            const bLead = b.isOps || b.isDeputyOps ? 1 : 0;
+            return aLead - bLead;
+          });
+        });
+
+        const foreignUnits = included.filter((u) => !regionSectors.includes(u.sector));
+        foreignUnits.forEach((u) => {
+          const foreignKey = u.sector || 'خارج النطاق';
+          if (!workingPools[foreignKey]) workingPools[foreignKey] = [];
+          workingPools[foreignKey].push(u);
+        });
+
+        const donors = [];
+        const receivers = [];
+        Object.keys(workingPools).forEach((s) => {
+          const targetForSec = regionSectors.includes(s) ? targetCounts[s] || 0 : 0;
+          const diff = workingPools[s].length - targetForSec;
+          if (diff > 0) {
+            for (let i = 0; i < diff; i++) donors.push(s);
+          } else if (diff < 0) {
+            for (let i = 0; i < Math.abs(diff); i++) receivers.push(s);
+          }
+        });
+
+        const prioRank = (s) => {
+          if (specialSec && s === specialSec) return -1;
+          const idx = region.priorityOrder.indexOf(s);
+          return idx === -1 ? 99 : idx;
+        };
+        receivers.sort((a, b) => prioRank(a) - prioRank(b));
+
+        const commands = [];
+        const pairCount = Math.min(donors.length, receivers.length);
+        for (let i = 0; i < pairCount; i++) {
+          const fromSector = donors[i];
+          const toSector = receivers[i];
+          const unit = workingPools[fromSector].shift();
+          if (unit) {
+            workingPools[toSector].push(unit);
+            commands.push({
+              unitCode: unit.code,
+              fromSector,
+              toSector,
+              text: `شِل ${unit.code} من ${fromSector} وودّها إلى ${toSector}`
+            });
+          }
+        }
+
+        return {
+          region,
+          included,
+          excluded,
+          total,
+          forsanActive: specialActive,
+          currentBySector,
+          targetCounts,
+          commands
+        };
+      }
+
+      function getArabicTimestampParts(now = new Date()) {
+        const days = ['الاحد', 'الاثنين', 'الثلاثاء', 'الاربعاء', 'الخميس', 'الجمعة', 'السبت'];
+        const dayName = days[now.getDay()];
+        let hours = now.getHours();
+        const minutes = String(now.getMinutes()).padStart(2, '0');
+        const period = hours >= 12 ? 'م' : 'ص';
+        hours = hours % 12;
+        if (hours === 0) hours = 12;
+        const timeStr = `${String(hours).padStart(2, '0')}:${minutes} ${period}`;
+        const year = now.getFullYear();
+        const month = String(now.getMonth() + 1).padStart(2, '0');
+        const day = String(now.getDate()).padStart(2, '0');
+        const dateStr = `${year}/${month}/${day}`;
+        return { timeStr, dayName, dateStr };
+      }
+
+      function createBlankDraftFromPrevious(prevText) {
+        const { timeStr, dayName, dateStr } = getArabicTimestampParts();
+        const numMatch = (prevText || '').match(/رقم\s*\(\s*(\d+)\s*\)/);
+        const repNum = numMatch ? String(parseInt(numMatch[1], 10) || 1) : '1';
+        const region = getActiveRegion();
+
+        if (region.id === 'sandy') {
+          return `تم تحديث تقرير عمليات  ( ساندي و بوليتو ) رقم ( ${repNum} )  في تمام الساعه  (${timeStr} )  في يوم ( ${dayName} ) التاريخ ${dateStr}
+
+القيادة :
+E-000
+
+اشراف عام :
+E-000
+
+مشرف ميداني :
+E-000
+
+العمليات :
+E-000 |
+
+نائب العمليات :
+E-000 |
+
+سين 1 :
+E-000
+
+سين :
+E-000
+
+باء 1 :
+E-000
+
+باء :
+E-000
+
+جيم 1 :
+E-000
+
+جيم 2 :
+E-000
+
+دعم :
+E-000
+
+الميناء :
+E-000
+
+وحدات البحث و الانقاذ :
+E-000
+
+تسجيل خروج :
+E-000`;
+        }
+
+        return `تم تحديث تقرير عمليات  ( لوس سانتوس ) رقم ( ${repNum} )  في تمام الساعه  (${timeStr} )  في يوم ( ${dayName} ) التاريخ ${dateStr}
+
+القيادة :
+E-000
+
+اشراف عام :
+E-000
+
+مشرف ميداني :
+E-000
+
+العمليات :
+E-000 |
+
+نائب العمليات :
+E-000 |
+
+لام 1 :
+E-000
+
+لام 2 :
+E-000
+
+لام 3 :
+E-000
+
+لام 4 :
+E-000
+
+لام 5 :
+E-000
+
+فرسان :
+E-000
+
+دعم :
+E-000
+
+الميناء :
+E-000
+
+وحدات البحث و الانقاذ :
+E-000
+
+تسجيل خروج :
+E-000`;
+      }
+
+      function parsePreviousReport(reportText) {
+        const prevSectorMap = {};
+        const mentionsByCode = {};
+        const activeFieldCodes = new Set();
+        const allPrevCodes = new Set();
+        const fieldSupervisors = new Map();
+        const generalSupervisors = new Map();
+        const logoutCodes = new Set();
+        const sectorCounts = {};
+        let prevReportNum = 1;
+
+        const numMatch = (reportText || '').match(/رقم\s*\(\s*(\d+)\s*\)/);
+        if (numMatch) {
+          prevReportNum = parseInt(numMatch[1], 10) || 1;
+        }
+
+        const sections = [
+          'القيادة',
+          'اشراف عام',
+          'مشرف ميداني',
+          'العمليات',
+          'نائب العمليات',
+          'لام 1',
+          'لام 2',
+          'لام 3',
+          'لام 4',
+          'لام 5',
+          'فرسان',
+          'باء 1',
+          'باء',
+          'سين 1',
+          'سين',
+          'جيم 1',
+          'جيم 2',
+          'دعم',
+          'الميناء',
+          'وحدات البحث و الانقاذ',
+          'تسجيل خروج'
+        ];
+
+        const fieldSectors = new Set(['لام 1', 'لام 2', 'لام 3', 'لام 4', 'لام 5', 'فرسان', 'باء', 'باء 1', 'سين', 'سين 1', 'جيم 1', 'جيم 2']);
+        let currentSection = null;
+
+        for (const rawLine of (reportText || '').split(/\r?\n/)) {
+          const line = rawLine.trim();
+          if (!line) continue;
+
+          const matchedSec = sections.find((sec) => {
+            const escapedSec = sec.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s+');
+            return new RegExp(`^${escapedSec}\\s*:`, 'i').test(line);
+          });
+
+          if (matchedSec) {
+            currentSection = matchedSec;
+            const afterColon = line.replace(/^[^:]+:\s*/, '').trim();
+            if (!afterColon || /^E-000?$|^E-00$/i.test(afterColon) || afterColon === '-') continue;
+            processSectionLine(afterColon);
+            continue;
+          }
+
+          if (!currentSection) continue;
+          processSectionLine(line);
+        }
+
+        function processSectionLine(lineText) {
+          if (!currentSection || /^E-000?$|^E-00$/i.test(lineText) || lineText === '-') return;
+
+          const mentionMatch = lineText.match(/(<@!?\d+>)/);
+          const codeMatch = lineText.match(/\b([EHPRSAMG]-\d{2,4})\b/i);
+
+          if (currentSection === 'مشرف ميداني') {
+            const mentionMatches = Array.from(lineText.matchAll(/<@!?\d+>/g)).map((m) => m[0]);
+            const tokens = mentionMatches.length > 0
+              ? mentionMatches
+              : lineText.split(/\s*[-–—|،,]\s*/).map((t) => t.trim()).filter(Boolean);
+            tokens.forEach((tok) => {
+              if (/^E-000?$|^E-00$/i.test(tok) || tok === '-') return;
+              const codeForTok = codeMatch ? codeMatch[1].toUpperCase() : tok;
+              fieldSupervisors.set(tok, {
+                code: codeForTok,
+                mention: /^<@!?\d+>$/.test(tok) ? tok : mentionMatch ? mentionMatch[1] : '',
+                raw: lineText
+              });
+            });
+          }
+
+          if (codeMatch) {
+            const code = codeMatch[1].toUpperCase();
+            if (mentionMatch) {
+              mentionsByCode[code] = mentionMatch[1];
+            }
+            const eNumMatch = code.match(/^E-(\d+)$/);
+            const isSupervisorCode =
+              currentSection === 'القيادة' ||
+              currentSection === 'اشراف عام' ||
+              currentSection === 'مشرف ميداني' ||
+              (eNumMatch && parseInt(eNumMatch[1], 10) < 200);
+
+            if (currentSection !== 'تسجيل خروج' && !isSupervisorCode) {
+              allPrevCodes.add(code);
+            }
+            if (currentSection === 'تسجيل خروج') {
+              logoutCodes.add(code);
+            }
+            if (currentSection === 'اشراف عام') {
+              generalSupervisors.set(code, { code, mention: mentionMatch ? mentionMatch[1] : '', raw: lineText });
+            }
+            if (fieldSectors.has(currentSection)) {
+              prevSectorMap[code] = currentSection;
+              activeFieldCodes.add(code);
+              sectorCounts[currentSection] = (sectorCounts[currentSection] || 0) + 1;
+            }
+          }
+        }
+
+        return {
+          prevSectorMap,
+          mentionsByCode,
+          activeFieldCodes,
+          allPrevCodes,
+          fieldSupervisors,
+          generalSupervisors,
+          logoutCodes,
+          sectorCounts,
+          prevReportNum
+        };
+      }
+
+      function renderReportUpdater() {
+        const nowParts = getArabicTimestampParts();
+        if (liveClockBadge) {
+          liveClockBadge.textContent = `${nowParts.timeStr} • ${nowParts.dayName} • ${nowParts.dateStr}`;
+        }
+
+        const prevText = previousReportTextarea?.value || '';
+        const parsedPrev = parsePreviousReport(prevText);
+
+        if (autoIncrementReportCheckbox?.checked && reportNumberInput) {
+          if (prevText.trim()) {
+            reportNumberInput.value = String(parsedPrev.prevReportNum + 1);
+          }
+        }
+        const nextReportNum = parseInt(reportNumberInput?.value || '1', 10) || 1;
+
+        const waveSourceText = reportWaveLinesTextarea?.value || rawLinesTextarea?.value || '';
+        const entries = parseRadioLines(waveSourceText).filter(
+          (e) => !manualLoggedOutCodes.has((e.baseCode || e.code || '').toUpperCase())
+        );
+        const plan = computeDispatchPlan(entries);
+        const region = getActiveRegion();
+
+        const finalSectorMap = {};
+        const usedCodes = new Set();
+
+        region.allSectors.forEach((sec) => {
+          finalSectorMap[sec] = [];
+        });
+
+        const poolByCurrentSector = {};
+        region.allSectors.forEach((sec) => {
+          poolByCurrentSector[sec] = [...(plan.currentBySector[sec] || [])];
+        });
+
+        const foreignList = plan.included.filter((u) => !region.allSectors.includes(u.sector));
+
+        const pickUnitAvoidingSameSector = (targetSec) => {
+          const sameSecIdx = poolByCurrentSector[targetSec]?.findIndex(
+            (u) => !usedCodes.has(u.baseCode) && parsedPrev.prevSectorMap[u.baseCode] !== targetSec
+          );
+          if (sameSecIdx !== undefined && sameSecIdx !== -1) {
+            const [picked] = poolByCurrentSector[targetSec].splice(sameSecIdx, 1);
+            return picked;
+          }
+
+          for (const donorSec of region.allSectors) {
+            if (donorSec === targetSec) continue;
+            const idx = poolByCurrentSector[donorSec]?.findIndex(
+              (u) => !usedCodes.has(u.baseCode) && parsedPrev.prevSectorMap[u.baseCode] !== targetSec
+            );
+            if (idx !== undefined && idx !== -1) {
+              const [picked] = poolByCurrentSector[donorSec].splice(idx, 1);
+              return picked;
+            }
+          }
+
+          const foreignIdx = foreignList.findIndex(
+            (u) => !usedCodes.has(u.baseCode) && parsedPrev.prevSectorMap[u.baseCode] !== targetSec
+          );
+          if (foreignIdx !== -1) {
+            const [picked] = foreignList.splice(foreignIdx, 1);
+            return picked;
+          }
+
+          for (const donorSec of region.allSectors) {
+            const idx = poolByCurrentSector[donorSec]?.findIndex((u) => !usedCodes.has(u.baseCode));
+            if (idx !== undefined && idx !== -1) {
+              const [picked] = poolByCurrentSector[donorSec].splice(idx, 1);
+              return picked;
+            }
+          }
+
+          const anyForeignIdx = foreignList.findIndex((u) => !usedCodes.has(u.baseCode));
+          if (anyForeignIdx !== -1) {
+            const [picked] = foreignList.splice(anyForeignIdx, 1);
+            return picked;
+          }
+
+          return null;
+        };
+
+        region.allSectors.forEach((sec) => {
+          const tgt = plan.targetCounts[sec] || 0;
+          for (let i = 0; i < tgt; i++) {
+            const unit = pickUnitAvoidingSameSector(sec);
+            if (unit) {
+              usedCodes.add(unit.baseCode);
+              finalSectorMap[sec].push(unit);
+            }
+          }
+        });
+
+        const opsList = [];
+        const deputyOpsList = [];
+        const leadershipList = [];
+        const generalSupList = [];
+        const fieldSupList = [];
+        const supportList = [];
+        const portList = [];
+        const sarList = [];
+        const code7List = [];
+
+        entries.forEach((e) => {
+          const code = e.baseCode;
+          if (e.isCode7) {
+            code7List.push(code);
+            return;
+          }
+          if (e.roleLabel === 'بحث وإنقاذ') sarList.push(code);
+          else if (e.roleLabel === 'الميناء') portList.push(code);
+          else if (e.roleLabel === 'دعم') supportList.push(code);
+          else if (e.roleLabel === 'قيادة') leadershipList.push(code);
+          else if (e.roleLabel === 'إشراف عام') generalSupList.push(code);
+          else if (e.roleLabel === 'مشرف ميداني') fieldSupList.push(code);
+          else if (e.isOps) opsList.push(code);
+          else if (e.isDeputyOps) deputyOpsList.push(code);
+        });
+
+        const loggedOut = [];
+        parsedPrev.allPrevCodes.forEach((prevCode) => {
+          const isNowActive =
+            usedCodes.has(prevCode) ||
+            opsList.includes(prevCode) ||
+            deputyOpsList.includes(prevCode) ||
+            leadershipList.includes(prevCode) ||
+            generalSupList.includes(prevCode) ||
+            fieldSupList.includes(prevCode) ||
+            supportList.includes(prevCode) ||
+            portList.includes(prevCode) ||
+            sarList.includes(prevCode);
+          if (!isNowActive && !code7List.includes(prevCode)) {
+            loggedOut.push(prevCode);
+          }
+        });
+        code7List.forEach((c7) => {
+          if (!loggedOut.includes(c7)) loggedOut.push(c7);
+        });
+        manualLoggedOutCodes.forEach((mCode) => {
+          const isBackActive =
+            usedCodes.has(mCode) ||
+            opsList.includes(mCode) ||
+            deputyOpsList.includes(mCode) ||
+            leadershipList.includes(mCode) ||
+            generalSupList.includes(mCode) ||
+            fieldSupList.includes(mCode) ||
+            supportList.includes(mCode) ||
+            portList.includes(mCode) ||
+            sarList.includes(mCode);
+          if (!isBackActive && !loggedOut.includes(mCode)) {
+            loggedOut.push(mCode);
+          }
+        });
+
+        const formatListOrZero = (arr) => (arr.length > 0 ? arr.join('\n') : 'E-000');
+        const formatOpsOrZero = (arr) => (arr.length > 0 ? arr.map((code) => `${code} |`).join('\n') : 'E-000 |');
+
+        const sectorLines = region.reportOrder.map((sec) => {
+          const unitsInSec = (finalSectorMap[sec] || []).map((u) => u.baseCode);
+          return `${sec} :\n${formatListOrZero(unitsInSec)}`;
+        });
+
+        const reportLines = [
+          `تم تحديث تقرير عمليات  ( ${region.reportCityName} ) رقم ( ${nextReportNum} )  في تمام الساعه  (${nowParts.timeStr} )  في يوم ( ${nowParts.dayName} ) التاريخ ${nowParts.dateStr}`,
+          '',
+          'القيادة :',
+          formatListOrZero(leadershipList),
+          '',
+          'اشراف عام :',
+          formatListOrZero(generalSupList),
+          '',
+          'مشرف ميداني :',
+          formatListOrZero(fieldSupList),
+          '',
+          'العمليات :',
+          formatOpsOrZero(opsList),
+          '',
+          'نائب العمليات :',
+          formatOpsOrZero(deputyOpsList),
+          '',
+          ...sectorLines.flatMap((block) => [block, '']),
+          'دعم :',
+          formatListOrZero(supportList),
+          '',
+          'الميناء :',
+          formatListOrZero(portList),
+          '',
+          'وحدات البحث و الانقاذ :',
+          formatListOrZero(sarList),
+          '',
+          'تسجيل خروج :',
+          formatListOrZero(loggedOut)
+        ];
+
+        const finalReportText = reportLines.join('\n').replace(/\n{3,}/g, '\n\n').trim();
+        if (generatedReportOutput) {
+          generatedReportOutput.value = finalReportText;
+        }
+
+        const comparisonRows = [];
+        region.allSectors.forEach((sec) => {
+          (finalSectorMap[sec] || []).forEach((u) => {
+            const prevSec = parsedPrev.prevSectorMap[u.baseCode] || 'غير مسجل سابقاً';
+            const repeated = prevSec === sec;
+            comparisonRows.push({
+              code: u.baseCode,
+              prevSec,
+              newSec: sec,
+              repeated
+            });
+          });
+        });
+
+        const repeatedCount = comparisonRows.filter((r) => r.repeated).length;
+        if (rotationStatusBadge) {
+          if (comparisonRows.length === 0) {
+            rotationStatusBadge.className = 'px-2.5 py-1 rounded-lg text-xs font-extrabold bg-obsidian-800 text-gray-300 border border-white/15';
+            rotationStatusBadge.textContent = 'بانتظار البيانات';
+          } else if (repeatedCount === 0) {
+            rotationStatusBadge.className = 'px-2.5 py-1 rounded-lg text-xs font-extrabold bg-emerald-950/70 text-emerald-300 border border-emerald-500/30';
+            rotationStatusBadge.textContent = '100% مواقع مختلفة';
+          } else {
+            rotationStatusBadge.className = 'px-2.5 py-1 rounded-lg text-xs font-extrabold bg-amber-950/80 text-amber-300 border border-amber-500/40';
+            rotationStatusBadge.textContent = `تنبيه: ${repeatedCount} تكرار`;
+          }
+        }
+
+        if (rotationComparisonList) {
+          rotationComparisonList.innerHTML =
+            comparisonRows.length === 0
+              ? '<div class="p-4 text-xs text-gray-500 text-center">لا توجد وحدات موزعة حالياً للمقارنة.</div>'
+              : comparisonRows
+                  .map(
+                    (row) => `
+                    <div class="flex items-center justify-between gap-2 px-3.5 py-2.5 text-xs">
+                      <span class="font-mono font-extrabold text-white">${escapeHtml(row.code)}</span>
+                      <div class="flex items-center gap-2">
+                        <span class="text-gray-400">${escapeHtml(row.prevSec)}</span>
+                        <span class="text-gray-500">←</span>
+                        <span class="px-2 py-0.5 rounded-md font-bold ${row.repeated ? 'bg-amber-950 text-amber-300 border border-amber-500/40' : 'bg-emerald-950 text-emerald-300 border border-emerald-500/30'}">${escapeHtml(row.newSec)}</span>
+                      </div>
+                    </div>
+                  `
+                  )
+                  .join('');
+        }
+
+        if (loggedOutCountBadge) {
+          loggedOutCountBadge.textContent = String(loggedOut.length);
+        }
+        if (loggedOutChips) {
+          loggedOutChips.innerHTML =
+            loggedOut.length === 0
+              ? '<span class="text-xs text-gray-500">لا توجد وحدات مسجّلة خروج حالياً</span>'
+              : loggedOut
+                  .map(
+                    (c) =>
+                      `<span class="px-2.5 py-1 rounded-lg text-xs font-mono font-bold bg-rose-950/70 text-rose-200 border border-rose-500/35">${escapeHtml(c)}</span>`
+                  )
+                  .join('');
+        }
+
+        if (supReport1Textarea && supReport1Textarea.dataset.manualEdit !== '1') {
+          supReport1Textarea.value = prevText;
+        }
+        if (supReport2Textarea && supReport2Textarea.dataset.manualEdit !== '1') {
+          supReport2Textarea.value = finalReportText;
+        }
+        renderSupervisorsComparison();
+      }
+
+      function renderSupervisorsComparison() {
+        if (!unchangedUnitsList || !missingSupervisorsList) return;
+
+        const r1Text = (supReport1Textarea?.value || '').trim();
+        const r2Text = (supReport2Textarea?.value || '').trim();
+
+        const p1 = parsePreviousReport(r1Text);
+        const p2 = parsePreviousReport(r2Text);
+
+        if (distributionAuditBadge && distributionAuditDetails) {
+          if (!r2Text) {
+            distributionAuditBadge.className = 'px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-obsidian-800 text-gray-300 border border-white/15';
+            distributionAuditBadge.textContent = 'بانتظار الإدخال';
+            distributionAuditDetails.innerHTML = 'أدخل تقرير 2 للتحقق من مطابقة عدد الوحدات وتوزيعها على القطاعات حسب الأولوية والحدود المعتمدة.';
+          } else {
+            const region = getActiveRegion();
+            const actualFieldUnits = Array.from(p2.activeFieldCodes);
+            const syntheticEntries = actualFieldUnits.map((code) => ({
+              code,
+              baseCode: code,
+              sector: p2.prevSectorMap[code] || region.allSectors[0],
+              roleLabel: 'وحدة ميدانية',
+              isCode7: false,
+              isOps: false,
+              isDeputyOps: false,
+              included: true,
+              excludeReason: ''
+            }));
+            const expectedPlan = computeDispatchPlan(syntheticEntries);
+
+            const mismatches = [];
+            region.allSectors.forEach((sec) => {
+              const actualCnt = p2.sectorCounts[sec] || 0;
+              const expectedCnt = expectedPlan.targetCounts[sec] || 0;
+              if (actualCnt !== expectedCnt) {
+                mismatches.push(`${sec}: المتواجد (${actualCnt}) والمطلوب حسب العدد (${expectedCnt})`);
+              }
+            });
+
+            if (actualFieldUnits.length === 0) {
+              distributionAuditBadge.className = 'px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-amber-950 text-amber-300 border border-amber-500/30';
+              distributionAuditBadge.textContent = 'لا توجد وحدات ميدانية';
+              distributionAuditDetails.innerHTML = 'لم يتم رصد وحدات ميدانية موزعة على القطاعات في تقرير 2.';
+            } else if (mismatches.length === 0) {
+              distributionAuditBadge.className = 'px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-emerald-950 text-emerald-300 border border-emerald-500/40';
+              distributionAuditBadge.textContent = `صحيح — توزيع مطابق لعدد (${actualFieldUnits.length}) وحدة`;
+              distributionAuditDetails.innerHTML = `
+                <span class="text-emerald-300 font-bold">تم التأكد:</span> ترتيب وتوزيع الوحدات في تقرير 2 صحيح تماماً ومتطابق مع العدد المتواجد (<strong>${actualFieldUnits.length}</strong> وحدة) وفق أولوية وحدود (${escapeHtml(region.label)}).
+              `;
+            } else {
+              distributionAuditBadge.className = 'px-2.5 py-0.5 rounded-full text-xs font-extrabold bg-rose-950 text-rose-300 border border-rose-500/40';
+              distributionAuditBadge.textContent = `يوجد اختلاف في التوزيع (${mismatches.length})`;
+              distributionAuditDetails.innerHTML = `
+                <span class="text-rose-300 font-bold">تنبيه توزيع لعدد (${actualFieldUnits.length}) وحدة:</span> ${escapeHtml(mismatches.join(' | '))}
+              `;
+            }
+          }
+        }
+
+        if (!r1Text && !r2Text) {
+          if (unchangedUnitsCountBadge) unchangedUnitsCountBadge.textContent = '0';
+          if (missingSupervisorsCountBadge) missingSupervisorsCountBadge.textContent = '0';
+          unchangedUnitsList.innerHTML = '<div class="p-3.5 text-xs text-gray-500 text-center">أدخل تقرير 1 وتقرير 2 لعرض حالة تبدّل مواقع الوحدات.</div>';
+          missingSupervisorsList.innerHTML = '<div class="p-3.5 rounded-xl bg-obsidian-900/70 border border-white/10 text-xs text-gray-500 text-center">لا توجد أكواد مشرفين محذوفة أو مسجّلة خروج حالياً.</div>';
+          return;
+        }
+
+        const unchangedUnits = [];
+        const usedReplacementSectors = new Set();
+        const region = getActiveRegion();
+        const candidateSectors = [...region.priorityOrder, ...region.allSectors].filter((v, i, arr) => arr.indexOf(v) === i);
+
+        Object.keys(p1.prevSectorMap).forEach((code) => {
+          const sec1 = p1.prevSectorMap[code];
+          const sec2 = p2.prevSectorMap[code];
+          if (sec2 && sec1 === sec2) {
+            const suggestedSector =
+              candidateSectors.find((s) => s !== sec1 && !usedReplacementSectors.has(s)) ||
+              candidateSectors.find((s) => s !== sec1) ||
+              sec1;
+            usedReplacementSectors.add(suggestedSector);
+            unchangedUnits.push({ code, sector: sec1, suggestedSector });
+          }
+        });
+
+        if (unchangedUnitsCountBadge) {
+          unchangedUnitsCountBadge.textContent = String(unchangedUnits.length);
+        }
+
+        if (unchangedUnits.length === 0) {
+          unchangedUnitsList.innerHTML =
+            '<div class="p-3.5 text-xs text-emerald-300 font-bold text-center">ممتاز — جميع الوحدات المشتركة بدّلت مواقعها في تقرير 2 عن تقرير 1.</div>';
+        } else {
+          unchangedUnitsList.innerHTML = unchangedUnits
+            .map(
+              (u) => `
+              <div class="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2.5 text-xs">
+                <span class="font-mono font-extrabold text-white">${escapeHtml(u.code)}</span>
+                <div class="flex items-center gap-1.5 flex-wrap">
+                  <span class="px-2 py-0.5 rounded-md font-bold bg-amber-950 text-amber-200 border border-amber-500/30">
+                    بقي في (${escapeHtml(u.sector)})
+                  </span>
+                  <span class="px-2 py-0.5 rounded-md font-bold bg-emerald-950 text-emerald-300 border border-emerald-500/30">
+                    الموقع المناسب: (${escapeHtml(u.suggestedSector)})
+                  </span>
+                </div>
+              </div>
+            `
+            )
+            .join('');
+        }
+
+        const missingSups = [];
+        const logoutSectionMatch = r2Text.match(/تسجيل\s*خروج\s*:?\s*([\s\S]*)$/i);
+        const r2LogoutText = logoutSectionMatch ? logoutSectionMatch[1] : '';
+
+        p1.fieldSupervisors.forEach((supInfo, supKey) => {
+          const stillInFieldSup = p2.fieldSupervisors.has(supKey);
+          const inLogout =
+            p2.logoutCodes.has(supInfo.code) ||
+            (supKey && r2LogoutText.includes(supKey));
+          if (!stillInFieldSup || inLogout) {
+            const copyValue = supInfo.mention || supKey;
+            missingSups.push({
+              displayId: supInfo.mention || supKey,
+              copyValue,
+              canCopy: Boolean(copyValue),
+              role: 'مشرف ميداني',
+              raw: supInfo.raw,
+              status: inLogout ? 'تم تسجيل خروجه في تقرير 2' : 'غير متواجد في مشرف ميداني بتقرير 2'
+            });
+          }
+        });
+
+        p1.generalSupervisors.forEach((supInfo, code) => {
+          const stillInGenSup = p2.generalSupervisors.has(code);
+          const inLogout = p2.logoutCodes.has(code);
+          if (!stillInGenSup || inLogout) {
+            missingSups.push({
+              displayId: supInfo.mention ? `${supInfo.mention} (${code})` : code,
+              copyValue: '',
+              canCopy: false,
+              role: 'إشراف عام',
+              raw: supInfo.raw,
+              status: inLogout ? 'تم تسجيل خروجه في تقرير 2' : 'تم حذف كوده من إشراف عام في تقرير 2'
+            });
+          }
+        });
+
+        if (missingSupervisorsCountBadge) {
+          missingSupervisorsCountBadge.textContent = String(missingSups.length);
+        }
+
+        const copyableMissingSups = missingSups.filter((m) => m.canCopy && m.copyValue);
+        const copyAllMissingSupsBtn = document.getElementById('copyAllMissingSupervisorsBtn');
+        if (copyAllMissingSupsBtn) {
+          if (copyableMissingSups.length > 0) {
+            copyAllMissingSupsBtn.classList.remove('hidden');
+            copyAllMissingSupsBtn.dataset.allCopies = copyableMissingSups.map((m) => m.copyValue).join(' ');
+          } else {
+            copyAllMissingSupsBtn.classList.add('hidden');
+            copyAllMissingSupsBtn.dataset.allCopies = '';
+          }
+        }
+
+        if (missingSupervisorsList) {
+          if (missingSups.length === 0) {
+            missingSupervisorsList.innerHTML =
+              '<div class="p-3.5 rounded-xl bg-obsidian-900/70 border border-white/10 text-xs text-emerald-300 font-bold text-center">جميع مشرفي التقرير 1 ما زالوا متواجدين في تقرير 2.</div>';
+          } else {
+            missingSupervisorsList.innerHTML = missingSups
+              .map(
+                (item, idx) => `
+                <div class="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-rose-950/35 border border-rose-500/35 px-3.5 py-2.5 text-xs">
+                  <div class="flex items-center gap-2">
+                    <span class="font-mono font-extrabold text-white text-sm" dir="ltr">${escapeHtml(item.displayId)}</span>
+                    <span class="px-2 py-0.5 rounded-md font-bold bg-purple-950 text-purple-200 border border-purple-500/30">${escapeHtml(item.role)}</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <span class="font-bold text-rose-300">${escapeHtml(item.status)}</span>
+                    ${
+                      item.canCopy
+                        ? `<button
+                      type="button"
+                      data-copy-index="${idx}"
+                      class="missing-sup-copy-btn px-2.5 py-1 rounded-lg text-[11px] font-extrabold bg-purple-700/80 hover:bg-purple-600 text-white border border-purple-400/30 transition cursor-pointer"
+                    >نسخ</button>`
+                        : ''
+                    }
+                  </div>
+                </div>
+              `
+              )
+              .join('');
+
+            missingSupervisorsList.querySelectorAll('.missing-sup-copy-btn').forEach((btn) => {
+              btn.addEventListener('click', () => {
+                const idx = parseInt(btn.getAttribute('data-copy-index') || '-1', 10);
+                const val = idx >= 0 && missingSups[idx] && missingSups[idx].canCopy ? missingSups[idx].copyValue : '';
+                copyToClipboard(val, 'تم نسخ يوزر/منشن المشرف');
+              });
+            });
+          }
+        }
+      }
+
+      function renderAll() {
+        const region = getActiveRegion();
+        const entries = parseRadioLines(rawLinesTextarea?.value || '');
+        const plan = computeDispatchPlan(entries);
+
+        countedUnitsBadge.textContent = `الوحدات المحسوبة: ${plan.total}`;
+        if (regionPrioritySummary) {
+          regionPrioritySummary.textContent = `${region.label} (${region.priorityOrder.join(' ← ')})`;
+        }
+
+        if (plan.commands.length === 0) {
+          latestCommandsText = plan.total > 0 ? 'التوزيع متوازن حالياً — لا توجد تعديلات مطلوبة.' : '';
+          commandsContainer.innerHTML = `
+            <div class="rounded-xl bg-obsidian-900/90 border border-white/10 p-4 text-sm text-emerald-300 font-bold text-center">
+              ${plan.total > 0 ? 'التوزيع متوازن حالياً حسب الأولوية والحدود — لا توجد تعديلات مطلوبة.' : 'ارفع صورة أو أدخل وحدات في القائمة للبدء باستخراج ترتيب وحدات الميدان.'}
+            </div>
+          `;
+        } else {
+          latestCommandsText = plan.commands.map((c) => c.text).join('\n');
+          commandsContainer.innerHTML = plan.commands
+            .map(
+              (cmd, idx) => `
+              <div class="flex items-center justify-between gap-3 rounded-xl bg-obsidian-900 border border-crimson-500/35 px-4 py-3 shadow-sm">
+                <div class="flex items-center gap-2.5 text-sm sm:text-base font-extrabold text-white">
+                  <span class="w-6 h-6 rounded-lg bg-crimson-600/30 border border-crimson-500/50 text-crimson-300 text-xs font-mono flex items-center justify-center shrink-0">${idx + 1}</span>
+                  <span>شِل <span class="text-amber-300 font-mono">${escapeHtml(cmd.unitCode)}</span> من <span class="text-rose-300">${escapeHtml(cmd.fromSector)}</span> وودّها إلى <span class="text-emerald-300">${escapeHtml(cmd.toSector)}</span></span>
+                </div>
+                <button
+                  type="button"
+                  data-cmd="${escapeAttr(cmd.text)}"
+                  class="single-cmd-copy px-2.5 py-1 rounded-lg text-[11px] font-bold bg-obsidian-800 hover:bg-obsidian-700 text-gray-200 border border-white/10 shrink-0 cursor-pointer"
+                >نسخ</button>
+              </div>
+            `
+            )
+            .join('');
+
+          document.querySelectorAll('.single-cmd-copy').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              copyToClipboard(btn.getAttribute('data-cmd') || '', 'تم نسخ أمر الترتيب');
+            });
+          });
+        }
+
+        const specialBadgeHtml = region.specialSector
+          ? `<span class="px-2.5 py-1 rounded-lg font-bold ${plan.forsanActive ? 'bg-emerald-950/80 text-emerald-300 border border-emerald-500/30' : 'bg-obsidian-900 text-gray-400 border border-white/10'}">
+              ${escapeHtml(region.specialSector)}: ${plan.forsanActive ? `مُفعّل (1 وحدة لأن العدد ≥ ${region.specialMinUnits})` : `غير مطلوب (العدد أقل من ${region.specialMinUnits})`}
+            </span>`
+          : `<span class="px-2.5 py-1 rounded-lg font-bold ${(plan.targetCounts['جيم 2'] || 0) > 0 ? 'bg-emerald-950/80 text-emerald-300 border border-emerald-500/30' : 'bg-obsidian-900 text-gray-400 border border-white/10'}">
+              جيم 2: ${(plan.targetCounts['جيم 2'] || 0) > 0 ? `مُفعّل (${plan.targetCounts['جيم 2']}/3 بعد اكتمال جميع التوجيهات)` : 'احتياطي (يُفعّل عند اكتمال الحد الأقصى للبقية)'}
+            </span>`;
+
+        statusNotesBar.innerHTML = `
+          ${specialBadgeHtml}
+          <span class="px-2.5 py-1 rounded-lg bg-obsidian-900 text-gray-300 border border-white/10">
+            الأولوية: ${region.priorityOrder.map(escapeHtml).join(' ← ')}
+          </span>
+        `;
+
+        sectorsGrid.innerHTML = region.allSectors.map((sector) => {
+          const cur = plan.currentBySector[sector]?.length || 0;
+          const tgt = plan.targetCounts[sector] || 0;
+          const cap = region.caps[sector] ?? 0;
+          const diff = tgt - cur;
+          const badgeClass =
+            diff > 0
+              ? 'bg-emerald-950 text-emerald-300 border-emerald-500/40'
+              : diff < 0
+              ? 'bg-rose-950 text-rose-300 border-rose-500/40'
+              : 'bg-obsidian-950 text-gray-300 border-white/10';
+          return `
+            <div class="rounded-xl bg-obsidian-900/90 border border-white/10 p-3.5 space-y-2">
+              <div class="flex items-center justify-between">
+                <span class="text-sm font-extrabold text-white">${escapeHtml(sector)}</span>
+                <span class="text-[11px] font-mono text-gray-400">الحد: ${cap}</span>
+              </div>
+              <div class="flex items-center justify-between text-xs">
+                <span class="text-gray-400">الحالي: <strong class="text-white font-mono">${cur}</strong></span>
+                <span class="text-gray-500">←</span>
+                <span class="px-2 py-0.5 rounded-md border font-bold ${badgeClass}">المستهدف: ${tgt}</span>
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        includedCountLabel.textContent = String(plan.included.length);
+        excludedCountLabel.textContent = String(plan.excluded.length);
+
+        includedChips.innerHTML =
+          plan.included.length === 0
+            ? '<span class="text-xs text-gray-500">لا توجد وحدات محسوبة</span>'
+            : plan.included
+                .map(
+                  (u) =>
+                    `<span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-emerald-950/60 text-emerald-200 border border-emerald-500/30">${escapeHtml(u.code)} (${escapeHtml(u.sector)})</span>`
+                )
+                .join('');
+
+        excludedChips.innerHTML =
+          plan.excluded.length === 0
+            ? '<span class="text-xs text-gray-500">لا يوجد مستبعدون</span>'
+            : plan.excluded
+                .map(
+                  (u) =>
+                    `<span class="px-2.5 py-1 rounded-lg text-xs font-bold bg-amber-950/60 text-amber-200 border border-amber-500/30">${escapeHtml(u.code)} — ${escapeHtml(u.roleLabel)}</span>`
+                )
+                .join('');
+
+        parsedBreakdownList.innerHTML =
+          entries.length === 0
+            ? '<div class="p-4 text-xs text-gray-500 text-center">لا توجد سطور محللة حالياً.</div>'
+            : entries
+                .map(
+                  (u) => `
+                  <div class="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2.5 text-xs">
+                    <div class="flex items-center gap-2">
+                      <span class="font-mono font-extrabold text-white">${escapeHtml(u.code)}</span>
+                      <span class="px-2 py-0.5 rounded-md font-bold ${u.included ? 'bg-emerald-950 text-emerald-300 border border-emerald-500/30' : 'bg-amber-950 text-amber-300 border border-amber-500/30'}">${escapeHtml(u.roleLabel)}</span>
+                      ${u.sector ? `<span class="text-gray-400">(${escapeHtml(u.sector)})</span>` : ''}
+                    </div>
+                    <span class="text-[11px] ${u.included ? 'text-emerald-400' : 'text-gray-400'}">
+                      ${u.included ? 'داخل في التوزيع' : escapeHtml(u.excludeReason)}
+                    </span>
+                  </div>
+                `
+                )
+                .join('');
+
+        renderReportUpdater();
+      }
+
+      function setOcrProgress(visible, text = '', pct = 0) {
+        const clamped = Math.max(0, Math.min(100, Math.round(pct)));
+
+        if (ocrStatusBox) {
+          if (!visible || currentOcrScope !== 'dispatch') {
+            ocrStatusBox.classList.add('hidden');
+          } else {
+            ocrStatusBox.classList.remove('hidden');
+            if (ocrStatusText) ocrStatusText.textContent = text;
+            if (ocrProgressPercent) ocrProgressPercent.textContent = `${clamped}%`;
+            if (ocrProgressBar) ocrProgressBar.style.width = `${clamped}%`;
+          }
+        }
+
+        if (reportOcrStatusBox) {
+          if (!visible || currentOcrScope !== 'report') {
+            reportOcrStatusBox.classList.add('hidden');
+          } else {
+            reportOcrStatusBox.classList.remove('hidden');
+            if (reportOcrStatusText) {
+              reportOcrStatusText.textContent = text ? `جاري العمل: ${text}` : 'جاري العمل على قراءة الصورة...';
+            }
+            if (reportOcrProgressPercent) reportOcrProgressPercent.textContent = `${clamped}%`;
+            if (reportOcrProgressBar) reportOcrProgressBar.style.width = `${clamped}%`;
+          }
+        }
+      }
+
+      function buildPreprocessedDataUrl(imgEl, mode = 'hud-color', threshold = 165) {
+        const srcW = imgEl.naturalWidth || imgEl.width;
+        const srcH = imgEl.naturalHeight || imgEl.height;
+        const scale = Math.min(4.2, Math.max(2.6, 1500 / Math.max(200, srcW)));
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.max(1, Math.round(srcW * scale));
+        canvas.height = Math.max(1, Math.round(srcH * scale));
+        const ctx = canvas.getContext('2d');
+        ctx.fillStyle = '#ffffff';
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.imageSmoothingEnabled = true;
+        ctx.imageSmoothingQuality = 'high';
+        ctx.drawImage(imgEl, 0, 0, canvas.width, canvas.height);
+
+        const imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+        const px = imgData.data;
+
+        for (let i = 0; i < px.length; i += 4) {
+          const r = px[i];
+          const g = px[i + 1];
+          const b = px[i + 2];
+          const lum = 0.299 * r + 0.587 * g + 0.114 * b;
+          const maxC = Math.max(r, g, b);
+          const minC = Math.min(r, g, b);
+          const sat = maxC - minC;
+
+          const isHudHit =
+            (b > r + 8 && g > 65 && b > 90) ||
+            (g > 100 && b > 120 && r < 185) ||
+            (r > g + 22 && r > b + 22 && r > 85) ||
+            (g > r + 24 && g > b + 18 && g > 95) ||
+            (r > 218 && g > 218 && b > 218 && sat < 28);
+
+          if (mode === 'grayscale-boost') {
+            // تدرج رمادي عالي التباين يحافظ على الحروف البيضاء ذات الظل الأسود على الخلفيات الرملية والفاتحة
+            const norm = Math.max(0, Math.min(255, ((lum - 128) * 1.65) + 128));
+            px[i] = norm;
+            px[i + 1] = norm;
+            px[i + 2] = norm;
+          } else if (mode === 'white-outline') {
+            // عزل النص الأبيض الساطع وحواف الظل الداكن حوله
+            const isBrightWhite = r > 224 && g > 224 && b > 224 && sat < 26;
+            const isDarkShadow = lum < 85;
+            const isRedOrGreen = (r > g + 25 && r > b + 25) || (g > r + 25 && g > b + 20);
+            const v = isBrightWhite || isDarkShadow || isRedOrGreen ? 0 : 255;
+            px[i] = v;
+            px[i + 1] = v;
+            px[i + 2] = v;
+          } else if (mode === 'inverted-hud') {
+            const v = isHudHit ? 0 : 255;
+            px[i] = v;
+            px[i + 1] = v;
+            px[i + 2] = v;
+          } else if (mode === 'stroke-emphasis') {
+            const v = isHudHit || lum < threshold * 0.58 ? 0 : 255;
+            px[i] = v;
+            px[i + 1] = v;
+            px[i + 2] = v;
+          } else if (mode === 'threshold') {
+            const v = lum < threshold ? 0 : 255;
+            px[i] = v;
+            px[i + 1] = v;
+            px[i + 2] = v;
+          } else {
+            const v = isHudHit ? 10 : 255;
+            px[i] = v;
+            px[i + 1] = v;
+            px[i + 2] = v;
+          }
+        }
+
+        ctx.putImageData(imgData, 0, 0);
+        return canvas.toDataURL('image/png');
+      }
+
+      function buildRowSliceDataUrls(imgEl, threshold = 165) {
+        const srcW = imgEl.naturalWidth || imgEl.width;
+        const srcH = imgEl.naturalHeight || imgEl.height;
+        const baseCanvas = document.createElement('canvas');
+        baseCanvas.width = srcW;
+        baseCanvas.height = srcH;
+        const baseCtx = baseCanvas.getContext('2d');
+        baseCtx.drawImage(imgEl, 0, 0, srcW, srcH);
+
+        const data = baseCtx.getImageData(0, 0, srcW, srcH).data;
+        const rowCounts = new Array(srcH).fill(0);
+
+        const isHudPixel = (r, g, b) => {
+          const maxC = Math.max(r, g, b);
+          const minC = Math.min(r, g, b);
+          const sat = maxC - minC;
+          const isCyanOrBlueText = (b > r + 8 && g > 65 && b > 90) || (g > 100 && b > 120 && r < 185);
+          const isRedMarkerOrText = r > g + 22 && r > b + 22 && r > 85;
+          const isGreenOpsText = g > r + 24 && g > b + 18 && g > 95;
+          const isCrispWhiteText = r > 224 && g > 224 && b > 224 && sat < 26;
+          const isDarkOutline = r < 80 && g < 80 && b < 80;
+          return isCyanOrBlueText || isRedMarkerOrText || isGreenOpsText || isCrispWhiteText || isDarkOutline;
+        };
+
+        for (let y = 0; y < srcH; y++) {
+          let hits = 0;
+          for (let x = 0; x < srcW; x++) {
+            const idx = (y * srcW + x) * 4;
+            if (isHudPixel(data[idx], data[idx + 1], data[idx + 2])) {
+              hits++;
+            }
+          }
+          rowCounts[y] = hits;
+        }
+
+        const minHits = Math.max(4, Math.round(srcW * 0.018));
+        const maxHits = Math.round(srcW * 0.88);
+        const rowMask = rowCounts.map((c) => c >= minHits && c <= maxHits);
+
+        const bands = [];
+        let start = -1;
+        for (let y = 0; y < srcH; y++) {
+          if (rowMask[y] && start === -1) {
+            start = y;
+          } else if (!rowMask[y] && start !== -1) {
+            if (y - start >= 5) {
+              bands.push({ top: Math.max(0, start - 5), bottom: Math.min(srcH, y + 5) });
+            }
+            start = -1;
+          }
+        }
+        if (start !== -1 && srcH - start >= 5) {
+          bands.push({ top: Math.max(0, start - 5), bottom: srcH });
+        }
+
+        const makeCroppedCanvasUrl = (cropX, cropY, cropW, cropH) => {
+          const scale = Math.min(4.8, Math.max(3.4, 150 / Math.max(10, cropH)));
+          const pad = 20;
+          const c = document.createElement('canvas');
+          c.width = Math.round(cropW * scale) + pad * 2;
+          c.height = Math.round(cropH * scale) + pad * 2;
+          const ctx = c.getContext('2d');
+          ctx.fillStyle = '#ffffff';
+          ctx.fillRect(0, 0, c.width, c.height);
+          ctx.imageSmoothingEnabled = true;
+          ctx.imageSmoothingQuality = 'high';
+          ctx.drawImage(baseCanvas, cropX, cropY, cropW, cropH, pad, pad, Math.round(cropW * scale), Math.round(cropH * scale));
+
+          const idata = ctx.getImageData(pad, pad, Math.round(cropW * scale), Math.round(cropH * scale));
+          const px = idata.data;
+          for (let i = 0; i < px.length; i += 4) {
+            const keep = isHudPixel(px[i], px[i + 1], px[i + 2]);
+            const v = keep ? 0 : 255;
+            px[i] = v;
+            px[i + 1] = v;
+            px[i + 2] = v;
+          }
+          ctx.putImageData(idata, pad, pad);
+          return c.toDataURL('image/png');
+        };
+
+        const slices = [];
+        for (const band of bands) {
+          const bandH = band.bottom - band.top;
+          let minX = srcW;
+          let maxX = 0;
+          for (let y = band.top; y < band.bottom; y++) {
+            for (let x = 0; x < srcW; x++) {
+              const idx = (y * srcW + x) * 4;
+              if (isHudPixel(data[idx], data[idx + 1], data[idx + 2])) {
+                if (x < minX) minX = x;
+                if (x > maxX) maxX = x;
+              }
+            }
+          }
+          if (maxX <= minX) continue;
+          const cropX = Math.max(0, minX - 12);
+          const cropW = Math.min(srcW - cropX, maxX - minX + 24);
+          if (cropW < 20) continue;
+
+          const leftCodeW = cropW;
+          const rightArabicW = Math.min(cropW, Math.max(95, Math.round(cropW * 0.82)));
+          const rightArabicX = cropX + (cropW - rightArabicW);
+
+          slices.push({
+            fullUrl: makeCroppedCanvasUrl(cropX, band.top, cropW, bandH),
+            codeZoneUrl: makeCroppedCanvasUrl(cropX, band.top, leftCodeW, bandH),
+            arabicZoneUrl: makeCroppedCanvasUrl(rightArabicX, band.top, rightArabicW, bandH)
+          });
+        }
+
+        return slices;
+      }
+
+      function scoreOcrText(text) {
+        const lines = (text || '').split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+        let score = 0;
+        for (const line of lines) {
+          const hasCode = /(?:CC|CD|CB|CA)?\|?[EHPRSAMG]\s*[-–—]?\s*\d{2,4}/i.test(line);
+          const hasArabicRole = /لام\s*[1-5]|فرسان|سين\s*1?|باء\s*1?|جيم\s*[12]|العمليات|نائب\s*العمليات|مشرف\s*ميداني|اشراف\s*عام|إشراف\s*عام|كود\s*7/i.test(line);
+          if (hasCode) score += 8;
+          if (hasArabicRole) score += 6;
+          if (hasCode && hasArabicRole) score += 6;
+          if (/\|/.test(line)) score += 2;
+        }
+        return score;
+      }
+
+      async function callGeminiVisionWithBackoff(base64ImageData, mimeType, promptText, maxRetries = 3) {
+        const apiKey = String(GEMINI_API_KEY || '').trim();
+        const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+        const payload = {
+          contents: [
+            {
+              role: 'user',
+              parts: [
+                { text: promptText },
+                {
+                  inlineData: {
+                    mimeType: mimeType || 'image/png',
+                    data: base64ImageData
+                  }
+                }
+              ]
+            }
+          ],
+          systemInstruction: {
+            parts: [
+              {
+                text: 'أنت أداة دقيقة جداً لقراءة نصوص قوائم الراديو (HUD) من الصور. استخرج كل سطر من الأعلى إلى الأسفل بنفس ترتيبه، واحذف أي أرقام داخل الأقواس المربعة [ ... ] أو أرقام الـ ID الملحقة في نهاية السطر، واحتفظ بالأدوار والقطاعات والأكواد مثل (لام 1، لام 2، لام 3، لام 4، لام 5، فرسان، العمليات، نائب العمليات، مشرف ميداني، E-xxx، CC|E-xxx، CC|H-xxx). أعد النصوص فقط سطراً بسطر بدون أي مقدمات أو شرح.'
+              }
+            ]
+          }
+        };
+
+        let delay = 900;
+        for (let attempt = 0; attempt <= maxRetries; attempt++) {
+          try {
+            const response = await fetch(apiUrl, {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(payload)
+            });
+            if (!response.ok) {
+              if (attempt < maxRetries && (response.status === 429 || response.status >= 500)) {
+                await new Promise((r) => setTimeout(r, delay));
+                delay *= 2;
+                continue;
+              }
+              return '';
+            }
+            const result = await response.json();
+            const outText = result?.candidates?.[0]?.content?.parts?.find((p) => typeof p.text === 'string')?.text || '';
+            if (outText.trim()) return outText.trim();
+            return '';
+          } catch {
+            if (attempt < maxRetries) {
+              await new Promise((r) => setTimeout(r, delay));
+              delay *= 2;
+              continue;
+            }
+            return '';
+          }
+        }
+        return '';
+      }
+
+      async function runVisionAndLocalOcr(imgEl, originalDataUrl = '', originalMimeType = 'image/png') {
+        setOcrProgress(true, 'جاري تحليل الصورة بأعلى دقة بصرية...', 15);
+
+        const base64Data = originalDataUrl && originalDataUrl.includes(',')
+          ? originalDataUrl.split(',')[1]
+          : '';
+
+        if (base64Data) {
+          setOcrProgress(true, 'جاري استخراج السطور والأكواد من الصورة...', 45);
+          const aiRawText = await callGeminiVisionWithBackoff(
+            base64Data,
+            originalMimeType,
+            'اقرأ جميع سطور قائمة الراديو في الصورة من الأعلى للأسفل، واكتب كل سطر في سطر مستقل بدون الأرقام التي داخل [ ... ] وبدون أرقام المعرف الزائدة.'
+          );
+          const aiCleaned = normalizeExtractedWaveLines(cleanExtractedOcrText(aiRawText));
+          if (scoreOcrText(aiCleaned) >= 12) {
+            if (processedPreview) processedPreview.src = originalDataUrl;
+            setOcrProgress(true, 'اكتملت قراءة الصورة عبر Gemini بدقة عالية', 100);
+            return aiCleaned;
+          }
+        }
+
+        return await runLocalOcr(imgEl);
+      }
+
+      function cropHudBoundingBox(imgEl) {
+        const srcW = imgEl.naturalWidth || imgEl.width;
+        const srcH = imgEl.naturalHeight || imgEl.height;
+        const c = document.createElement('canvas');
+        c.width = srcW;
+        c.height = srcH;
+        const ctx = c.getContext('2d');
+        ctx.drawImage(imgEl, 0, 0, srcW, srcH);
+
+        if (srcW < 450 && srcH < 650) {
+          return c;
+        }
+
+        const data = ctx.getImageData(0, 0, srcW, srcH).data;
+        let minX = srcW;
+        let minY = srcH;
+        let maxX = 0;
+        let maxY = 0;
+        let hitCount = 0;
+
+        for (let y = 0; y < srcH; y++) {
+          for (let x = 0; x < srcW; x++) {
+            const idx = (y * srcW + x) * 4;
+            const r = data[idx];
+            const g = data[idx + 1];
+            const b = data[idx + 2];
+            const sat = Math.max(r, g, b) - Math.min(r, g, b);
+            const isCyanHud = b > r + 14 && g > 75 && b > 105;
+            const isRedOrGreenHud = (r > g + 28 && r > b + 28 && r > 110) || (g > r + 28 && g > b + 22 && g > 110);
+            const isPureWhiteHud = r > 235 && g > 235 && b > 235 && sat < 20;
+            if (isCyanHud || isRedOrGreenHud || isPureWhiteHud) {
+              hitCount++;
+              if (x < minX) minX = x;
+              if (x > maxX) maxX = x;
+              if (y < minY) minY = y;
+              if (y > maxY) maxY = y;
+            }
+          }
+        }
+
+        if (hitCount < 40 || maxX <= minX || maxY <= minY) {
+          return c;
+        }
+
+        const padX = Math.round((maxX - minX) * 0.14) + 18;
+        const padY = Math.round((maxY - minY) * 0.12) + 18;
+        const cropX = Math.max(0, minX - padX);
+        const cropY = Math.max(0, minY - padY);
+        const cropW = Math.min(srcW - cropX, maxX - minX + padX * 2);
+        const cropH = Math.min(srcH - cropY, maxY - minY + padY * 2);
+
+        const cropped = document.createElement('canvas');
+        cropped.width = cropW;
+        cropped.height = cropH;
+        cropped.getContext('2d').drawImage(c, cropX, cropY, cropW, cropH, 0, 0, cropW, cropH);
+        return cropped;
+      }
+
+      async function runLocalOcr(imgEl) {
+        setOcrProgress(true, 'جاري قص شريط الراديو وتجهيز المحرك المحلي المطوّر...', 12);
+
+        const croppedHudCanvas = cropHudBoundingBox(imgEl);
+        const threshold = parseInt(ocrThresholdSlider?.value || '165', 10) || 165;
+        const grayBoostUrl = buildPreprocessedDataUrl(croppedHudCanvas, 'grayscale-boost', threshold);
+        const whiteOutlineUrl = buildPreprocessedDataUrl(croppedHudCanvas, 'white-outline', threshold);
+        const hudUrl = buildPreprocessedDataUrl(croppedHudCanvas, 'hud-color', threshold);
+        const strokeUrl = buildPreprocessedDataUrl(croppedHudCanvas, 'stroke-emphasis', threshold);
+        const threshUrl = buildPreprocessedDataUrl(croppedHudCanvas, 'threshold', threshold);
+        const invUrl = buildPreprocessedDataUrl(croppedHudCanvas, 'inverted-hud', threshold);
+        const rowSlices = buildRowSliceDataUrls(croppedHudCanvas, threshold);
+        if (processedPreview) processedPreview.src = rowSlices[0]?.fullUrl || grayBoostUrl;
+        const araWorker = await Tesseract.createWorker('ara', 1);
+        const araEngWorker = await Tesseract.createWorker('ara+eng', 1, {
+          logger: (m) => {
+            if (m.status === 'recognizing text' && typeof m.progress === 'number') {
+              setOcrProgress(true, 'جاري استخراج نصوص الموجة...', 25 + m.progress * 35);
+            }
+          }
+        });
+        const engWorker = await Tesseract.createWorker('eng', 1);
+
+        const sliceLines = [];
+        const seenLines = new Set();
+        const seenCodes = new Set();
+
+        if (rowSlices.length >= 3 && rowSlices.length <= 35) {
+          await araWorker.setParameters({
+            preserve_interword_spaces: '1',
+            tessedit_pageseg_mode: '7'
+          });
+          await araEngWorker.setParameters({
+            preserve_interword_spaces: '1',
+            tessedit_pageseg_mode: '7'
+          });
+          await engWorker.setParameters({
+            preserve_interword_spaces: '1',
+            tessedit_pageseg_mode: '7',
+            tessedit_char_whitelist: 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789|-[] '
+          });
+
+          for (let idx = 0; idx < rowSlices.length; idx++) {
+            setOcrProgress(true, `جاري قراءة السطر ${idx + 1} من ${rowSlices.length}...`, 30 + ((idx + 1) / rowSlices.length) * 55);
+            const [resAraRight, resAraFull, resEngZone, resEngFull] = await Promise.all([
+              araWorker.recognize(rowSlices[idx].arabicZoneUrl),
+              araEngWorker.recognize(rowSlices[idx].fullUrl),
+              engWorker.recognize(rowSlices[idx].codeZoneUrl),
+              engWorker.recognize(rowSlices[idx].fullUrl)
+            ]);
+
+            const araRightText = (resAraRight?.data?.text || '').replace(/\r?\n+/g, ' ').trim();
+            const araFullText = (resAraFull?.data?.text || '').replace(/\r?\n+/g, ' ').trim();
+            const engZoneText = (resEngZone?.data?.text || '').replace(/\r?\n+/g, ' ').trim();
+            const engFullText = (resEngFull?.data?.text || '').replace(/\r?\n+/g, ' ').trim();
+
+            if (/موجة\s*الهلال|تقارير\s*الهلال|Radio/i.test(`${araRightText} ${araFullText} ${engFullText}`)) {
+              continue;
+            }
+
+            const codeFromZone = extractUnitCode(cleanExtractedOcrText(engZoneText));
+            const codeFromFull = extractUnitCode(cleanExtractedOcrText(engFullText));
+            const codeFromAra = extractUnitCode(cleanExtractedOcrText(araFullText));
+            const codeFromRight = extractUnitCode(cleanExtractedOcrText(araRightText));
+            const bestCode =
+              codeFromZone.displayCode ||
+              codeFromFull.displayCode ||
+              codeFromAra.displayCode ||
+              codeFromRight.displayCode;
+            const baseCodeKey = (
+              codeFromZone.baseCode ||
+              codeFromFull.baseCode ||
+              codeFromAra.baseCode ||
+              codeFromRight.baseCode ||
+              ''
+            ).toUpperCase();
+
+            const roleFromRight = normalizeRadioLineForOrder(araRightText);
+            const roleFromFull = normalizeRadioLineForOrder(araFullText);
+            const bestArabicRole =
+              roleFromRight && !/^[A-Z]{1,2}\|?[A-Z]-\d+/i.test(roleFromRight)
+                ? roleFromRight
+                : roleFromFull && !/^[A-Z]{1,2}\|?[A-Z]-\d+/i.test(roleFromFull)
+                ? roleFromFull
+                : '';
+
+            const combinedRaw =
+              bestArabicRole && bestCode
+                ? `${bestArabicRole} | ${bestCode}`
+                : bestCode || bestArabicRole || '';
+
+            const splitChunks = splitCompositeRadioLine(combinedRaw);
+            for (const chunk of splitChunks) {
+              const normalized = normalizeRadioLineForOrder(chunk);
+              if (normalized && normalized.length > 1) {
+                const dedupKey = normalized.replace(/\s+/g, ' ').toLowerCase();
+                if (baseCodeKey && seenCodes.has(baseCodeKey)) continue;
+                if (!seenLines.has(dedupKey)) {
+                  seenLines.add(dedupKey);
+                  if (baseCodeKey) seenCodes.add(baseCodeKey);
+                  sliceLines.push(normalized);
+                }
+              }
+            }
+          }
+        }
+
+        await araWorker.terminate();
+        await araEngWorker.setParameters({
+          preserve_interword_spaces: '1',
+          tessedit_pageseg_mode: '6'
+        });
+
+        const candidates = [
+          { label: 'grayscale-boost', url: grayBoostUrl, progress: 86 },
+          { label: 'white-outline', url: whiteOutlineUrl, progress: 89 },
+          { label: 'hud-color', url: hudUrl, progress: 92 },
+          { label: 'stroke-emphasis', url: strokeUrl, progress: 95 },
+          { label: 'inverted-hud', url: invUrl, progress: 98 }
+        ];
+
+        let bestFullText = '';
+        let bestFullScore = -1;
+        let bestImgUrl = grayBoostUrl;
+
+        for (const cand of candidates) {
+          setOcrProgress(true, 'جاري مطابقة النتائج واختيار الأدق...', cand.progress);
+          const res = await araEngWorker.recognize(cand.url);
+          const dedupFull = new Set();
+          const cleaned = cleanExtractedOcrText(res?.data?.text || '')
+            .split(/\r?\n/)
+            .flatMap(splitCompositeRadioLine)
+            .map(normalizeRadioLineForOrder)
+            .filter((line) => {
+              if (!line) return false;
+              const k = line.replace(/\s+/g, ' ').toLowerCase();
+              if (dedupFull.has(k)) return false;
+              dedupFull.add(k);
+              return true;
+            })
+            .join('\n');
+          const score = scoreOcrText(cleaned);
+          if (score > bestFullScore) {
+            bestFullScore = score;
+            bestFullText = cleaned;
+            bestImgUrl = cand.url;
+          }
+          if (bestFullScore >= 90) break;
+        }
+
+        await araEngWorker.terminate();
+        await engWorker.terminate();
+
+        const sliceText = sliceLines.join('\n');
+        const sliceScore = scoreOcrText(sliceText);
+        const rawCombinedText = sliceScore >= bestFullScore && sliceScore > 0 ? sliceText : bestFullText;
+        const finalText = normalizeExtractedWaveLines(rawCombinedText);
+
+        if (processedPreview) processedPreview.src = sliceScore >= bestFullScore && rowSlices[0]?.fullUrl ? rowSlices[0].fullUrl : bestImgUrl;
+        setOcrProgress(true, 'اكتملت قراءة الصورة', 100);
+        return finalText;
+      }
+
+      async function handleImageFile(file, targetScope = activeTab) {
+        if (!file || !file.type.startsWith('image/')) {
+          showToast('يرجى اختيار ملف صورة صالح (PNG / JPG / WEBP)', 'warning');
+          return;
+        }
+
+        currentOcrScope = targetScope === 'report' ? 'report' : 'dispatch';
+        setOcrProgress(true, 'جاري تجهيز الصورة وبدء الاستخراج...', 5);
+
+        if (currentOcrScope === 'report') {
+          if (reportWaveLinesTextarea) reportWaveLinesTextarea.value = '';
+        } else {
+          if (rawLinesTextarea) rawLinesTextarea.value = '';
+        }
+
+        const reader = new FileReader();
+        reader.onload = () => {
+          const dataUrl = String(reader.result || '');
+          if (!dataUrl) return;
+
+          if (imagePreview) imagePreview.src = dataUrl;
+          if (dropPlaceholder) dropPlaceholder.classList.add('hidden');
+          if (previewWrapper) previewWrapper.classList.remove('hidden');
+          if (imageMeta) {
+            const kb = Math.max(1, Math.round(file.size / 1024));
+            imageMeta.textContent = `${file.name || 'image.png'} (${kb} KB)`;
+          }
+
+          const tempImg = new Image();
+          tempImg.onload = async () => {
+            try {
+              const extractedText = normalizeExtractedWaveLines(
+                await runVisionAndLocalOcr(tempImg, dataUrl, file.type || 'image/png')
+              );
+              if (targetScope === 'report') {
+                if (reportWaveLinesTextarea) {
+                  reportWaveLinesTextarea.value = extractedText;
+                }
+                renderReportUpdater();
+              } else {
+                if (rawLinesTextarea) {
+                  rawLinesTextarea.value = extractedText;
+                }
+                renderAll();
+              }
+              setTimeout(() => setOcrProgress(false), 900);
+              if (extractedText.trim()) {
+                showToast('تمت قراءة الصورة واستخراج السطور بنجاح', 'success');
+              } else {
+                showToast('لم يتم العثور على سطور واضحة في الصورة', 'warning');
+              }
+            } catch (err) {
+              console.error(err);
+              setOcrProgress(false);
+              showToast('حدث خطأ أثناء قراءة الصورة، حاول مرة أخرى', 'error');
+            }
+          };
+          tempImg.src = dataUrl;
+        };
+        reader.readAsDataURL(file);
+      }
+
+      function setActiveRegion(regionKey) {
+        currentRegionKey = regionKey === 'sandy' ? 'sandy' : 'los';
+        const region = getActiveRegion();
+
+        if (regionBtnLos && regionBtnSandy) {
+          if (currentRegionKey === 'los') {
+            regionBtnLos.className = 'px-3 py-1 rounded-lg text-xs font-extrabold transition cursor-pointer bg-crimson-600 text-white shadow';
+            regionBtnSandy.className = 'px-3 py-1 rounded-lg text-xs font-extrabold transition cursor-pointer text-gray-300 hover:text-white';
+          } else {
+            regionBtnSandy.className = 'px-3 py-1 rounded-lg text-xs font-extrabold transition cursor-pointer bg-crimson-600 text-white shadow';
+            regionBtnLos.className = 'px-3 py-1 rounded-lg text-xs font-extrabold transition cursor-pointer text-gray-300 hover:text-white';
+          }
+        }
+
+        if (quickSectorSelect) {
+          quickSectorSelect.innerHTML = region.allSectors
+            .map((sec) => `<option value="${escapeAttr(sec)}">${escapeHtml(sec)}</option>`)
+            .join('');
+        }
+
+        if (reportQuickSectorSelect) {
+          reportQuickSectorSelect.innerHTML = region.allSectors
+            .map((sec) => `<option value="${escapeAttr(sec)}">${escapeHtml(sec)}</option>`)
+            .join('');
+        }
+
+        renderAll();
+      }
+
+      regionBtnLos?.addEventListener('click', () => setActiveRegion('los'));
+      regionBtnSandy?.addEventListener('click', () => setActiveRegion('sandy'));
+
+      toggleModeBtn?.addEventListener('click', () => {
+        commandsOnlyMode = !commandsOnlyMode;
+        if (commandsOnlyMode) {
+          summarySection?.classList.add('hidden');
+          if (modeLabel) modeLabel.textContent = 'طريقة العرض: ترتيب وحدات الميدان فقط';
+        } else {
+          summarySection?.classList.remove('hidden');
+          if (modeLabel) modeLabel.textContent = 'طريقة العرض: ترتيب وحدات الميدان + الملخص';
+        }
+      });
+
+      tabBtnDispatch?.addEventListener('click', () => switchTab('dispatch'));
+      tabBtnReport?.addEventListener('click', () => switchTab('report'));
+      tabBtnSupervisors?.addEventListener('click', () => switchTab('supervisors'));
+
+      rawLinesTextarea?.addEventListener('input', () => renderAll());
+      previousReportTextarea?.addEventListener('input', () => renderReportUpdater());
+      reportWaveLinesTextarea?.addEventListener('input', () => renderReportUpdater());
+      reportNumberInput?.addEventListener('input', () => renderReportUpdater());
+      autoIncrementReportCheckbox?.addEventListener('change', () => renderReportUpdater());
+
+      document.getElementById('refreshReportNowBtn')?.addEventListener('click', () => {
+        renderReportUpdater();
+        showToast('تم تحديث الوقت والتقرير الآن', 'success');
+      });
+
+      document.getElementById('copyCommandsBtn')?.addEventListener('click', () => {
+        copyToClipboard(latestCommandsText, 'تم نسخ ترتيب وحدات الميدان');
+      });
+
+      document.getElementById('copyGeneratedReportBtn')?.addEventListener('click', () => {
+        copyToClipboard(generatedReportOutput?.value || '', 'تم نسخ التقرير الجاهز');
+      });
+
+      document.getElementById('copyBlankDraftBtn')?.addEventListener('click', () => {
+        const blank = createBlankDraftFromPrevious(previousReportTextarea?.value || '');
+        copyToClipboard(blank, 'تم نسخ نموذج التقرير الفارغ');
+      });
+
+      document.getElementById('clearLinesBtn')?.addEventListener('click', () => {
+        if (rawLinesTextarea) rawLinesTextarea.value = '';
+        renderAll();
+      });
+
+      document.getElementById('addQuickUnitBtn')?.addEventListener('click', () => {
+        const role = document.getElementById('quickRoleSelect')?.value || 'ميداني';
+        const sector = quickSectorSelect?.value || getActiveRegion().allSectors[0];
+        const rawInput = (document.getElementById('quickCodeInput')?.value || '').trim();
+        const isFieldSup = role === 'مشرف ميداني';
+        const codeValue = isFieldSup ? rawInput : rawInput.toUpperCase();
+
+        if (!codeValue) {
+          showToast(isFieldSup ? 'الصق منشن / كوبي يوزر المشرف الميداني أولاً' : 'أدخل كود الوحدة أولاً (مثال: E-208)', 'warning');
+          return;
+        }
+
+        let formattedLine = '';
+        if (role === 'ميداني') {
+          formattedLine = `${sector} | ${codeValue}`;
+        } else if (role === 'كود 7') {
+          formattedLine = `${sector} | كود 7 | ${codeValue}`;
+        } else if (['بحث وإنقاذ', 'قيادة', 'الميناء', 'دعم', 'إشراف عام', 'مشرف ميداني'].includes(role)) {
+          formattedLine = `${role} | ${codeValue}`;
+        } else {
+          formattedLine = `${role} | ${sector} | ${codeValue}`;
+        }
+
+        if (rawLinesTextarea) {
+          rawLinesTextarea.value = rawLinesTextarea.value.trim()
+            ? `${rawLinesTextarea.value.trim()}\n${formattedLine}`
+            : formattedLine;
+        }
+        const quickCodeEl = document.getElementById('quickCodeInput');
+        if (quickCodeEl) quickCodeEl.value = '';
+        renderAll();
+      });
+
+      const reportQuickRoleSelect = document.getElementById('reportQuickRoleSelect');
+      const reportQuickCodeInput = document.getElementById('reportQuickCodeInput');
+
+      function updateReportQuickRoleUI() {
+        if (!reportQuickRoleSelect || !reportQuickSectorSelect || !reportQuickCodeInput) return;
+        const role = reportQuickRoleSelect.value;
+        const noSectorRoles = ['مشرف ميداني', 'إشراف عام', 'قيادة', 'بحث وإنقاذ', 'الميناء', 'دعم'];
+
+        if (role === 'مشرف ميداني') {
+          reportQuickSectorSelect.disabled = true;
+          reportQuickSectorSelect.classList.add('opacity-40', 'cursor-not-allowed');
+          reportQuickCodeInput.placeholder = '<@123456789012345678>';
+          reportQuickCodeInput.classList.remove('uppercase');
+        } else if (noSectorRoles.includes(role)) {
+          reportQuickSectorSelect.disabled = true;
+          reportQuickSectorSelect.classList.add('opacity-40', 'cursor-not-allowed');
+          reportQuickCodeInput.placeholder = 'E-208';
+          reportQuickCodeInput.classList.add('uppercase');
+        } else {
+          reportQuickSectorSelect.disabled = false;
+          reportQuickSectorSelect.classList.remove('opacity-40', 'cursor-not-allowed');
+          reportQuickCodeInput.placeholder = 'E-208';
+          reportQuickCodeInput.classList.add('uppercase');
+        }
+      }
+
+      reportQuickRoleSelect?.addEventListener('change', updateReportQuickRoleUI);
+
+      document.getElementById('reportAddQuickUnitBtn')?.addEventListener('click', () => {
+        const role = reportQuickRoleSelect?.value || 'ميداني';
+        const sector = reportQuickSectorSelect?.value || getActiveRegion().allSectors[0];
+        const rawInput = (reportQuickCodeInput?.value || '').trim();
+        const isFieldSup = role === 'مشرف ميداني';
+        const codeValue = isFieldSup ? rawInput : rawInput.toUpperCase();
+
+        if (!codeValue) {
+          showToast(isFieldSup ? 'الصق منشن / كوبي يوزر المشرف الميداني أولاً' : 'أدخل كود الوحدة أولاً (مثال: E-208)', 'warning');
+          return;
+        }
+
+        if (!isFieldSup) {
+          manualLoggedOutCodes.delete(codeValue);
+        }
+
+        let formattedLine = '';
+        if (role === 'ميداني') {
+          formattedLine = `${sector} | ${codeValue}`;
+        } else if (role === 'كود 7') {
+          formattedLine = `${sector} | كود 7 | ${codeValue}`;
+        } else if (['بحث وإنقاذ', 'قيادة', 'الميناء', 'دعم', 'إشراف عام', 'مشرف ميداني'].includes(role)) {
+          formattedLine = `${role} | ${codeValue}`;
+        } else {
+          formattedLine = `${role} | ${sector} | ${codeValue}`;
+        }
+
+        if (reportWaveLinesTextarea) {
+          reportWaveLinesTextarea.value = reportWaveLinesTextarea.value.trim()
+            ? `${reportWaveLinesTextarea.value.trim()}\n${formattedLine}`
+            : formattedLine;
+        }
+        if (reportQuickCodeInput) reportQuickCodeInput.value = '';
+        renderReportUpdater();
+        showToast(`تمت إضافة (${formattedLine}) وتحديث التقرير`, 'success');
+      });
+
+      const reportQuickLogoutInput = document.getElementById('reportQuickLogoutInput');
+      document.getElementById('reportQuickLogoutBtn')?.addEventListener('click', () => {
+        const rawLogout = (reportQuickLogoutInput?.value || '').trim().toUpperCase();
+        if (!rawLogout) {
+          showToast('أدخل كود الوحدة المراد تسجيل خروجها أولاً (مثال: E-208)', 'warning');
+          return;
+        }
+
+        const { baseCode } = extractUnitCode(rawLogout);
+        const targetCode = (baseCode || rawLogout).toUpperCase();
+        manualLoggedOutCodes.add(targetCode);
+
+        const removeCodeLines = (text) =>
+          String(text || '')
+            .split(/\r?\n/)
+            .filter((line) => {
+              const extracted = extractUnitCode(line);
+              const lineCode = (extracted.baseCode || extracted.displayCode || '').toUpperCase();
+              return lineCode !== targetCode && !line.toUpperCase().includes(targetCode);
+            })
+            .join('\n');
+
+        if (reportWaveLinesTextarea && reportWaveLinesTextarea.value.trim()) {
+          reportWaveLinesTextarea.value = removeCodeLines(reportWaveLinesTextarea.value);
+        }
+        if (rawLinesTextarea && rawLinesTextarea.value.trim()) {
+          rawLinesTextarea.value = removeCodeLines(rawLinesTextarea.value);
+        }
+
+        if (reportQuickLogoutInput) reportQuickLogoutInput.value = '';
+        renderAll();
+        showToast(`تم تسجيل خروج (${targetCode}) وتعويض النقص حسب القاعدة المعتمدة`, 'success');
+      });
+
+      imageFileInput?.addEventListener('change', (e) => {
+        const file = e.target?.files?.[0];
+        if (file) {
+          handleImageFile(file, activeTab);
+          e.target.value = '';
+        }
+      });
+
+      document.getElementById('clearImageBtn')?.addEventListener('click', () => {
+        if (imagePreview) imagePreview.src = '';
+        if (processedPreview) processedPreview.src = '';
+        previewWrapper?.classList.add('hidden');
+        dropPlaceholder?.classList.remove('hidden');
+        setOcrProgress(false);
+      });
+
+      async function handlePasteFromClipboardButton(targetScope) {
+        try {
+          if (!navigator.clipboard || !navigator.clipboard.read) {
+            showToast('اضغط Ctrl+V مباشرة في الصفحة للصق الصورة من الحافظة', 'info');
+            return;
+          }
+          const items = await navigator.clipboard.read();
+          for (const item of items) {
+            const imgType = item.types.find((t) => t.startsWith('image/'));
+            if (imgType) {
+              const blob = await item.getType(imgType);
+              const file = new File([blob], 'clipboard.png', { type: imgType });
+              handleImageFile(file, targetScope);
+              return;
+            }
+          }
+          showToast('لا توجد صورة في الحافظة حالياً', 'warning');
+        } catch {
+          showToast('اضغط Ctrl+V مباشرة في الصفحة للصق الصورة', 'info');
+        }
+      }
+
+      document.getElementById('pasteClipboardBtn')?.addEventListener('click', () => handlePasteFromClipboardButton('dispatch'));
+      document.getElementById('reportPasteClipboardBtn')?.addEventListener('click', () => handlePasteFromClipboardButton('report'));
+
+      document.addEventListener('paste', (e) => {
+        const items = e.clipboardData?.items;
+        if (!items) return;
+        for (const item of items) {
+          if (item.type && item.type.startsWith('image/')) {
+            const file = item.getAsFile();
+            if (file) {
+              e.preventDefault();
+              handleImageFile(file, activeTab);
+              break;
+            }
+          }
+        }
+      });
+
+      if (dropZone) {
+        dropZone.addEventListener('dragenter', (e) => {
+          e.preventDefault();
+          dragCounter++;
+          dragOverlayBadge?.classList.remove('hidden');
+        });
+        dropZone.addEventListener('dragover', (e) => {
+          e.preventDefault();
+        });
+        dropZone.addEventListener('dragleave', (e) => {
+          e.preventDefault();
+          dragCounter = Math.max(0, dragCounter - 1);
+          if (dragCounter === 0) {
+            dragOverlayBadge?.classList.add('hidden');
+          }
+        });
+        dropZone.addEventListener('drop', (e) => {
+          e.preventDefault();
+          dragCounter = 0;
+          dragOverlayBadge?.classList.add('hidden');
+          const file = e.dataTransfer?.files?.[0];
+          if (file) handleImageFile(file, 'dispatch');
+        });
+      }
+
+      if (reportDropZone) {
+        reportDropZone.addEventListener('dragover', (e) => {
+          e.preventDefault();
+          reportDropZone.classList.add('border-emerald-400');
+        });
+        reportDropZone.addEventListener('dragleave', () => {
+          reportDropZone.classList.remove('border-emerald-400');
+        });
+        reportDropZone.addEventListener('drop', (e) => {
+          e.preventDefault();
+          reportDropZone.classList.remove('border-emerald-400');
+          const file = e.dataTransfer?.files?.[0];
+          if (file) handleImageFile(file, 'report');
+        });
+      }
+
+      ocrThresholdSlider?.addEventListener('input', () => {
+        if (ocrThresholdVal && ocrThresholdSlider) {
+          ocrThresholdVal.textContent = ocrThresholdSlider.value;
+        }
+      });
+
+      supervisorAuthForm?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const entered = (supervisorPasswordInput?.value || '').trim();
+        if (entered === SUPERVISOR_PASSCODE) {
+          isSupervisorUnlocked = true;
+          supervisorAuthError?.classList.add('hidden');
+          if (supervisorPasswordInput) supervisorPasswordInput.value = '';
+          syncSupervisorGateView();
+          showToast('تم فتح لوحة المشرفين بنجاح', 'success');
+        } else {
+          supervisorAuthError?.classList.remove('hidden');
+        }
+      });
+
+      document.getElementById('lockSupervisorsBtn')?.addEventListener('click', () => {
+        isSupervisorUnlocked = false;
+        syncSupervisorGateView();
+        showToast('تم قفل لوحة المشرفين', 'info');
+      });
+
+      document.getElementById('syncSupFromMainBtn')?.addEventListener('click', () => {
+        if (supReport1Textarea) {
+          supReport1Textarea.dataset.manualEdit = '0';
+          supReport1Textarea.value = previousReportTextarea?.value || '';
+        }
+        if (supReport2Textarea) {
+          supReport2Textarea.dataset.manualEdit = '0';
+          supReport2Textarea.value = generatedReportOutput?.value || '';
+        }
+        renderSupervisorsComparison();
+        showToast('تمت مزامنة التقريرين بنجاح', 'success');
+      });
+
+      document.getElementById('clearSupCompareBtn')?.addEventListener('click', () => {
+        if (supReport1Textarea) {
+          supReport1Textarea.value = '';
+          supReport1Textarea.dataset.manualEdit = '1';
+        }
+        if (supReport2Textarea) {
+          supReport2Textarea.value = '';
+          supReport2Textarea.dataset.manualEdit = '1';
+        }
+        renderSupervisorsComparison();
+      });
+
+      supReport1Textarea?.addEventListener('input', () => {
+        supReport1Textarea.dataset.manualEdit = '1';
+        renderSupervisorsComparison();
+      });
+
+      supReport2Textarea?.addEventListener('input', () => {
+        supReport2Textarea.dataset.manualEdit = '1';
+        renderSupervisorsComparison();
+      });
+
+      document.getElementById('copyAllMissingSupervisorsBtn')?.addEventListener('click', (e) => {
+        const allText = e.currentTarget?.dataset?.allCopies || '';
+        copyToClipboard(allText, 'تم نسخ جميع منشنات المشرفين المفقودين');
+      });
+
+      setInterval(() => {
+        const { timeStr, dayName, dateStr } = getArabicTimestampParts();
+        if (liveClockBadge) {
+          liveClockBadge.textContent = `${timeStr} • ${dayName} • ${dateStr}`;
+        }
+      }, 15000);
+
+      renderAll();
+    })();
+  </script>
+</body>
+</html>
